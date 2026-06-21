@@ -5,8 +5,8 @@ description = "A Pokémon GO PVP search string generator and local Pokedex helpe
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
-authors = [ { name = "pokéSearch Contributors" } ]
-keywords = ["pokemon", "pokemon go", "pvp", "search", "tkinter", "pokedex"]
+authors = [ { name = "pogo string utils Contributors" } ]
+keywords = ["pogo", "pokemon go", "pvp", "search", "tkinter", "pokedex"]
 
 [project.dependencies]
 requests = ">=2.0"

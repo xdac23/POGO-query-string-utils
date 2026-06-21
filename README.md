@@ -1,16 +1,30 @@
-# pokéSearch
+# PoGo dex utilities
 
-**pokéSearch** is a lightweight Python toolkit for Pokémon GO players and researchers who want to generate optimized PVP search strings, browse a local Pokedex, and manage evolution-based search query data.
+Here a lightweight Python toolkit for Pokemon GO players who want to generate optimized PVP search strings, browse a local Pokedex, and manage evolution-based search query data.
 
 ## Features
 
-- Graphical UI for generating Pokémon GO search strings by league and top ranking.
-- Support for Great, Ultra, Master, and combined league search generation.
-- Optional name-based search prefix generation for in-game search filters.
-- Translation utilities: numbers ↔ Pokémon names.
-- Simple 3-device trade optimizer for equalizing trades across three devices.
-- Local Pokedex browsing with generation grouping, sprite display, and missing-query generation.
-- Data fetcher for building `pokemon_data.json` from the PokéAPI.
+### 1. String search generator
+
+The first utility reads the CVS export files for the Great, Ultra and Master leagues (manually extracted from PokePVP) and allow you to create search strings from a given range of top meta creatures.
+
+For example, you can choose Great league, range from 1 (the top one) to 50 and it will return the list of pokemon numbers that fullfill the range, removing repeated ones like shadow or variants.
+
+You can also select Great + Ultra which will return the combined monsters for each league in a single string.
+
+### 2. Some utilities
+
+1. Translate numbers to pokemon names
+2. Translate pokemon names to numbers
+3. 3 device trading optimizer
+
+### 3. Pokedex
+
+This tab allows you to control your pokedex for all generations. I used it to have a control of my dex in Home, so I could decide which monsters to transfer and which one to evolve.
+
+You can generate the query string of the missing pokemons so you will not transfer them by mistake in pogo.
+
+You can select 'Include evolutions' it will generate a second string with the monsters you need to evolve.
 
 ## Repository Contents
 
@@ -23,7 +37,7 @@
 - `cp1500_all_overall_rankings.csv`, `cp2500_all_overall_rankings.csv`, `cp10000_all_overall_rankings.csv` — Ranking datasets for Great, Ultra, and Master leagues.
 - `pokedex_state.json` — Saved UI state for the Pokedex tab.
 - `backup/` — Stored Pokedex state backups and snapshots.
-- `sprites/` — Sprite assets used by the Pokedex UI.
+- `sprites/` — Sprite assets used by the Pokedex UI (fetched from a github repo which I cannot find anymore)
 
 ## Prerequisites
 
@@ -104,12 +118,7 @@ This regenerates `pokemon_data.json` using data from the PokéAPI.
 
 ## Contribution
 
-Contributions are welcome. Please open issues or pull requests for:
-
-- New search generation modes.
-- Improvements to ranking handling and deduplication.
-- Additional Pokémon GO filter support.
-- UI enhancements or bug fixes.
+Contributions are welcome. As you can see it's really home made but it has been extremely useful for me during all this years. Please open issues or pull requests for any improvement or fix
 
 ## License
 
