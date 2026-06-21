@@ -1,0 +1,7472 @@
+{
+    "1": {
+        "name": "bulbasaur",
+        "evolution_chain": [
+            "bulbasaur",
+            "ivysaur",
+            "venusaur"
+        ]
+    },
+    "2": {
+        "name": "ivysaur",
+        "evolution_chain": [
+            "bulbasaur",
+            "ivysaur",
+            "venusaur"
+        ]
+    },
+    "3": {
+        "name": "venusaur",
+        "evolution_chain": [
+            "bulbasaur",
+            "ivysaur",
+            "venusaur"
+        ]
+    },
+    "4": {
+        "name": "charmander",
+        "evolution_chain": [
+            "charmander",
+            "charmeleon",
+            "charizard"
+        ]
+    },
+    "5": {
+        "name": "charmeleon",
+        "evolution_chain": [
+            "charmander",
+            "charmeleon",
+            "charizard"
+        ]
+    },
+    "6": {
+        "name": "charizard",
+        "evolution_chain": [
+            "charmander",
+            "charmeleon",
+            "charizard"
+        ]
+    },
+    "7": {
+        "name": "squirtle",
+        "evolution_chain": [
+            "squirtle",
+            "wartortle",
+            "blastoise"
+        ]
+    },
+    "8": {
+        "name": "wartortle",
+        "evolution_chain": [
+            "squirtle",
+            "wartortle",
+            "blastoise"
+        ]
+    },
+    "9": {
+        "name": "blastoise",
+        "evolution_chain": [
+            "squirtle",
+            "wartortle",
+            "blastoise"
+        ]
+    },
+    "10": {
+        "name": "caterpie",
+        "evolution_chain": [
+            "caterpie",
+            "metapod",
+            "butterfree"
+        ]
+    },
+    "11": {
+        "name": "metapod",
+        "evolution_chain": [
+            "caterpie",
+            "metapod",
+            "butterfree"
+        ]
+    },
+    "12": {
+        "name": "butterfree",
+        "evolution_chain": [
+            "caterpie",
+            "metapod",
+            "butterfree"
+        ]
+    },
+    "13": {
+        "name": "weedle",
+        "evolution_chain": [
+            "weedle",
+            "kakuna",
+            "beedrill"
+        ]
+    },
+    "14": {
+        "name": "kakuna",
+        "evolution_chain": [
+            "weedle",
+            "kakuna",
+            "beedrill"
+        ]
+    },
+    "15": {
+        "name": "beedrill",
+        "evolution_chain": [
+            "weedle",
+            "kakuna",
+            "beedrill"
+        ]
+    },
+    "16": {
+        "name": "pidgey",
+        "evolution_chain": [
+            "pidgey",
+            "pidgeotto",
+            "pidgeot"
+        ]
+    },
+    "17": {
+        "name": "pidgeotto",
+        "evolution_chain": [
+            "pidgey",
+            "pidgeotto",
+            "pidgeot"
+        ]
+    },
+    "18": {
+        "name": "pidgeot",
+        "evolution_chain": [
+            "pidgey",
+            "pidgeotto",
+            "pidgeot"
+        ]
+    },
+    "19": {
+        "name": "rattata",
+        "evolution_chain": [
+            "rattata",
+            "raticate"
+        ]
+    },
+    "20": {
+        "name": "raticate",
+        "evolution_chain": [
+            "rattata",
+            "raticate"
+        ]
+    },
+    "21": {
+        "name": "spearow",
+        "evolution_chain": [
+            "spearow",
+            "fearow"
+        ]
+    },
+    "22": {
+        "name": "fearow",
+        "evolution_chain": [
+            "spearow",
+            "fearow"
+        ]
+    },
+    "23": {
+        "name": "ekans",
+        "evolution_chain": [
+            "ekans",
+            "arbok"
+        ]
+    },
+    "24": {
+        "name": "arbok",
+        "evolution_chain": [
+            "ekans",
+            "arbok"
+        ]
+    },
+    "25": {
+        "name": "pikachu",
+        "evolution_chain": [
+            "pichu",
+            "pikachu",
+            "raichu"
+        ]
+    },
+    "26": {
+        "name": "raichu",
+        "evolution_chain": [
+            "pichu",
+            "pikachu",
+            "raichu"
+        ]
+    },
+    "27": {
+        "name": "sandshrew",
+        "evolution_chain": [
+            "sandshrew",
+            "sandslash"
+        ]
+    },
+    "28": {
+        "name": "sandslash",
+        "evolution_chain": [
+            "sandshrew",
+            "sandslash"
+        ]
+    },
+    "29": {
+        "name": "nidoran-f",
+        "evolution_chain": [
+            "nidoran-f",
+            "nidorina",
+            "nidoqueen"
+        ]
+    },
+    "30": {
+        "name": "nidorina",
+        "evolution_chain": [
+            "nidoran-f",
+            "nidorina",
+            "nidoqueen"
+        ]
+    },
+    "31": {
+        "name": "nidoqueen",
+        "evolution_chain": [
+            "nidoran-f",
+            "nidorina",
+            "nidoqueen"
+        ]
+    },
+    "32": {
+        "name": "nidoran-m",
+        "evolution_chain": [
+            "nidoran-m",
+            "nidorino",
+            "nidoking"
+        ]
+    },
+    "33": {
+        "name": "nidorino",
+        "evolution_chain": [
+            "nidoran-m",
+            "nidorino",
+            "nidoking"
+        ]
+    },
+    "34": {
+        "name": "nidoking",
+        "evolution_chain": [
+            "nidoran-m",
+            "nidorino",
+            "nidoking"
+        ]
+    },
+    "35": {
+        "name": "clefairy",
+        "evolution_chain": [
+            "cleffa",
+            "clefairy",
+            "clefable"
+        ]
+    },
+    "36": {
+        "name": "clefable",
+        "evolution_chain": [
+            "cleffa",
+            "clefairy",
+            "clefable"
+        ]
+    },
+    "37": {
+        "name": "vulpix",
+        "evolution_chain": [
+            "vulpix",
+            "ninetales"
+        ]
+    },
+    "38": {
+        "name": "ninetales",
+        "evolution_chain": [
+            "vulpix",
+            "ninetales"
+        ]
+    },
+    "39": {
+        "name": "jigglypuff",
+        "evolution_chain": [
+            "igglybuff",
+            "jigglypuff",
+            "wigglytuff"
+        ]
+    },
+    "40": {
+        "name": "wigglytuff",
+        "evolution_chain": [
+            "igglybuff",
+            "jigglypuff",
+            "wigglytuff"
+        ]
+    },
+    "41": {
+        "name": "zubat",
+        "evolution_chain": [
+            "zubat",
+            "golbat",
+            "crobat"
+        ]
+    },
+    "42": {
+        "name": "golbat",
+        "evolution_chain": [
+            "zubat",
+            "golbat",
+            "crobat"
+        ]
+    },
+    "43": {
+        "name": "oddish",
+        "evolution_chain": [
+            "oddish",
+            "gloom",
+            "vileplume",
+            "bellossom"
+        ]
+    },
+    "44": {
+        "name": "gloom",
+        "evolution_chain": [
+            "oddish",
+            "gloom",
+            "vileplume",
+            "bellossom"
+        ]
+    },
+    "45": {
+        "name": "vileplume",
+        "evolution_chain": [
+            "oddish",
+            "gloom",
+            "vileplume",
+            "bellossom"
+        ]
+    },
+    "46": {
+        "name": "paras",
+        "evolution_chain": [
+            "paras",
+            "parasect"
+        ]
+    },
+    "47": {
+        "name": "parasect",
+        "evolution_chain": [
+            "paras",
+            "parasect"
+        ]
+    },
+    "48": {
+        "name": "venonat",
+        "evolution_chain": [
+            "venonat",
+            "venomoth"
+        ]
+    },
+    "49": {
+        "name": "venomoth",
+        "evolution_chain": [
+            "venonat",
+            "venomoth"
+        ]
+    },
+    "50": {
+        "name": "diglett",
+        "evolution_chain": [
+            "diglett",
+            "dugtrio"
+        ]
+    },
+    "51": {
+        "name": "dugtrio",
+        "evolution_chain": [
+            "diglett",
+            "dugtrio"
+        ]
+    },
+    "52": {
+        "name": "meowth",
+        "evolution_chain": [
+            "meowth",
+            "persian",
+            "perrserker"
+        ]
+    },
+    "53": {
+        "name": "persian",
+        "evolution_chain": [
+            "meowth",
+            "persian",
+            "perrserker"
+        ]
+    },
+    "54": {
+        "name": "psyduck",
+        "evolution_chain": [
+            "psyduck",
+            "golduck"
+        ]
+    },
+    "55": {
+        "name": "golduck",
+        "evolution_chain": [
+            "psyduck",
+            "golduck"
+        ]
+    },
+    "56": {
+        "name": "mankey",
+        "evolution_chain": [
+            "mankey",
+            "primeape",
+            "annihilape"
+        ]
+    },
+    "57": {
+        "name": "primeape",
+        "evolution_chain": [
+            "mankey",
+            "primeape",
+            "annihilape"
+        ]
+    },
+    "58": {
+        "name": "growlithe",
+        "evolution_chain": [
+            "growlithe",
+            "arcanine"
+        ]
+    },
+    "59": {
+        "name": "arcanine",
+        "evolution_chain": [
+            "growlithe",
+            "arcanine"
+        ]
+    },
+    "60": {
+        "name": "poliwag",
+        "evolution_chain": [
+            "poliwag",
+            "poliwhirl",
+            "poliwrath",
+            "politoed"
+        ]
+    },
+    "61": {
+        "name": "poliwhirl",
+        "evolution_chain": [
+            "poliwag",
+            "poliwhirl",
+            "poliwrath",
+            "politoed"
+        ]
+    },
+    "62": {
+        "name": "poliwrath",
+        "evolution_chain": [
+            "poliwag",
+            "poliwhirl",
+            "poliwrath",
+            "politoed"
+        ]
+    },
+    "63": {
+        "name": "abra",
+        "evolution_chain": [
+            "abra",
+            "kadabra",
+            "alakazam"
+        ]
+    },
+    "64": {
+        "name": "kadabra",
+        "evolution_chain": [
+            "abra",
+            "kadabra",
+            "alakazam"
+        ]
+    },
+    "65": {
+        "name": "alakazam",
+        "evolution_chain": [
+            "abra",
+            "kadabra",
+            "alakazam"
+        ]
+    },
+    "66": {
+        "name": "machop",
+        "evolution_chain": [
+            "machop",
+            "machoke",
+            "machamp"
+        ]
+    },
+    "67": {
+        "name": "machoke",
+        "evolution_chain": [
+            "machop",
+            "machoke",
+            "machamp"
+        ]
+    },
+    "68": {
+        "name": "machamp",
+        "evolution_chain": [
+            "machop",
+            "machoke",
+            "machamp"
+        ]
+    },
+    "69": {
+        "name": "bellsprout",
+        "evolution_chain": [
+            "bellsprout",
+            "weepinbell",
+            "victreebel"
+        ]
+    },
+    "70": {
+        "name": "weepinbell",
+        "evolution_chain": [
+            "bellsprout",
+            "weepinbell",
+            "victreebel"
+        ]
+    },
+    "71": {
+        "name": "victreebel",
+        "evolution_chain": [
+            "bellsprout",
+            "weepinbell",
+            "victreebel"
+        ]
+    },
+    "72": {
+        "name": "tentacool",
+        "evolution_chain": [
+            "tentacool",
+            "tentacruel"
+        ]
+    },
+    "73": {
+        "name": "tentacruel",
+        "evolution_chain": [
+            "tentacool",
+            "tentacruel"
+        ]
+    },
+    "74": {
+        "name": "geodude",
+        "evolution_chain": [
+            "geodude",
+            "graveler",
+            "golem"
+        ]
+    },
+    "75": {
+        "name": "graveler",
+        "evolution_chain": [
+            "geodude",
+            "graveler",
+            "golem"
+        ]
+    },
+    "76": {
+        "name": "golem",
+        "evolution_chain": [
+            "geodude",
+            "graveler",
+            "golem"
+        ]
+    },
+    "77": {
+        "name": "ponyta",
+        "evolution_chain": [
+            "ponyta",
+            "rapidash"
+        ]
+    },
+    "78": {
+        "name": "rapidash",
+        "evolution_chain": [
+            "ponyta",
+            "rapidash"
+        ]
+    },
+    "79": {
+        "name": "slowpoke",
+        "evolution_chain": [
+            "slowpoke",
+            "slowbro",
+            "slowking"
+        ]
+    },
+    "80": {
+        "name": "slowbro",
+        "evolution_chain": [
+            "slowpoke",
+            "slowbro",
+            "slowking"
+        ]
+    },
+    "81": {
+        "name": "magnemite",
+        "evolution_chain": [
+            "magnemite",
+            "magneton",
+            "magnezone"
+        ]
+    },
+    "82": {
+        "name": "magneton",
+        "evolution_chain": [
+            "magnemite",
+            "magneton",
+            "magnezone"
+        ]
+    },
+    "83": {
+        "name": "farfetchd",
+        "evolution_chain": [
+            "farfetchd",
+            "sirfetchd"
+        ]
+    },
+    "84": {
+        "name": "doduo",
+        "evolution_chain": [
+            "doduo",
+            "dodrio"
+        ]
+    },
+    "85": {
+        "name": "dodrio",
+        "evolution_chain": [
+            "doduo",
+            "dodrio"
+        ]
+    },
+    "86": {
+        "name": "seel",
+        "evolution_chain": [
+            "seel",
+            "dewgong"
+        ]
+    },
+    "87": {
+        "name": "dewgong",
+        "evolution_chain": [
+            "seel",
+            "dewgong"
+        ]
+    },
+    "88": {
+        "name": "grimer",
+        "evolution_chain": [
+            "grimer",
+            "muk"
+        ]
+    },
+    "89": {
+        "name": "muk",
+        "evolution_chain": [
+            "grimer",
+            "muk"
+        ]
+    },
+    "90": {
+        "name": "shellder",
+        "evolution_chain": [
+            "shellder",
+            "cloyster"
+        ]
+    },
+    "91": {
+        "name": "cloyster",
+        "evolution_chain": [
+            "shellder",
+            "cloyster"
+        ]
+    },
+    "92": {
+        "name": "gastly",
+        "evolution_chain": [
+            "gastly",
+            "haunter",
+            "gengar"
+        ]
+    },
+    "93": {
+        "name": "haunter",
+        "evolution_chain": [
+            "gastly",
+            "haunter",
+            "gengar"
+        ]
+    },
+    "94": {
+        "name": "gengar",
+        "evolution_chain": [
+            "gastly",
+            "haunter",
+            "gengar"
+        ]
+    },
+    "95": {
+        "name": "onix",
+        "evolution_chain": [
+            "onix",
+            "steelix"
+        ]
+    },
+    "96": {
+        "name": "drowzee",
+        "evolution_chain": [
+            "drowzee",
+            "hypno"
+        ]
+    },
+    "97": {
+        "name": "hypno",
+        "evolution_chain": [
+            "drowzee",
+            "hypno"
+        ]
+    },
+    "98": {
+        "name": "krabby",
+        "evolution_chain": [
+            "krabby",
+            "kingler"
+        ]
+    },
+    "99": {
+        "name": "kingler",
+        "evolution_chain": [
+            "krabby",
+            "kingler"
+        ]
+    },
+    "100": {
+        "name": "voltorb",
+        "evolution_chain": [
+            "voltorb",
+            "electrode"
+        ]
+    },
+    "101": {
+        "name": "electrode",
+        "evolution_chain": [
+            "voltorb",
+            "electrode"
+        ]
+    },
+    "102": {
+        "name": "exeggcute",
+        "evolution_chain": [
+            "exeggcute",
+            "exeggutor"
+        ]
+    },
+    "103": {
+        "name": "exeggutor",
+        "evolution_chain": [
+            "exeggcute",
+            "exeggutor"
+        ]
+    },
+    "104": {
+        "name": "cubone",
+        "evolution_chain": [
+            "cubone",
+            "marowak"
+        ]
+    },
+    "105": {
+        "name": "marowak",
+        "evolution_chain": [
+            "cubone",
+            "marowak"
+        ]
+    },
+    "106": {
+        "name": "hitmonlee",
+        "evolution_chain": [
+            "tyrogue",
+            "hitmonlee",
+            "hitmonchan",
+            "hitmontop"
+        ]
+    },
+    "107": {
+        "name": "hitmonchan",
+        "evolution_chain": [
+            "tyrogue",
+            "hitmonlee",
+            "hitmonchan",
+            "hitmontop"
+        ]
+    },
+    "108": {
+        "name": "lickitung",
+        "evolution_chain": [
+            "lickitung",
+            "lickilicky"
+        ]
+    },
+    "109": {
+        "name": "koffing",
+        "evolution_chain": [
+            "koffing",
+            "weezing"
+        ]
+    },
+    "110": {
+        "name": "weezing",
+        "evolution_chain": [
+            "koffing",
+            "weezing"
+        ]
+    },
+    "111": {
+        "name": "rhyhorn",
+        "evolution_chain": [
+            "rhyhorn",
+            "rhydon",
+            "rhyperior"
+        ]
+    },
+    "112": {
+        "name": "rhydon",
+        "evolution_chain": [
+            "rhyhorn",
+            "rhydon",
+            "rhyperior"
+        ]
+    },
+    "113": {
+        "name": "chansey",
+        "evolution_chain": [
+            "happiny",
+            "chansey",
+            "blissey"
+        ]
+    },
+    "114": {
+        "name": "tangela",
+        "evolution_chain": [
+            "tangela",
+            "tangrowth"
+        ]
+    },
+    "115": {
+        "name": "kangaskhan",
+        "evolution_chain": [
+            "kangaskhan"
+        ]
+    },
+    "116": {
+        "name": "horsea",
+        "evolution_chain": [
+            "horsea",
+            "seadra",
+            "kingdra"
+        ]
+    },
+    "117": {
+        "name": "seadra",
+        "evolution_chain": [
+            "horsea",
+            "seadra",
+            "kingdra"
+        ]
+    },
+    "118": {
+        "name": "goldeen",
+        "evolution_chain": [
+            "goldeen",
+            "seaking"
+        ]
+    },
+    "119": {
+        "name": "seaking",
+        "evolution_chain": [
+            "goldeen",
+            "seaking"
+        ]
+    },
+    "120": {
+        "name": "staryu",
+        "evolution_chain": [
+            "staryu",
+            "starmie"
+        ]
+    },
+    "121": {
+        "name": "starmie",
+        "evolution_chain": [
+            "staryu",
+            "starmie"
+        ]
+    },
+    "122": {
+        "name": "mr-mime",
+        "evolution_chain": [
+            "mime-jr",
+            "mr-mime",
+            "mr-rime"
+        ]
+    },
+    "123": {
+        "name": "scyther",
+        "evolution_chain": [
+            "scyther",
+            "scizor",
+            "kleavor"
+        ]
+    },
+    "124": {
+        "name": "jynx",
+        "evolution_chain": [
+            "smoochum",
+            "jynx"
+        ]
+    },
+    "125": {
+        "name": "electabuzz",
+        "evolution_chain": [
+            "elekid",
+            "electabuzz",
+            "electivire"
+        ]
+    },
+    "126": {
+        "name": "magmar",
+        "evolution_chain": [
+            "magby",
+            "magmar",
+            "magmortar"
+        ]
+    },
+    "127": {
+        "name": "pinsir",
+        "evolution_chain": [
+            "pinsir"
+        ]
+    },
+    "128": {
+        "name": "tauros",
+        "evolution_chain": [
+            "tauros"
+        ]
+    },
+    "129": {
+        "name": "magikarp",
+        "evolution_chain": [
+            "magikarp",
+            "gyarados"
+        ]
+    },
+    "130": {
+        "name": "gyarados",
+        "evolution_chain": [
+            "magikarp",
+            "gyarados"
+        ]
+    },
+    "131": {
+        "name": "lapras",
+        "evolution_chain": [
+            "lapras"
+        ]
+    },
+    "132": {
+        "name": "ditto",
+        "evolution_chain": [
+            "ditto"
+        ]
+    },
+    "133": {
+        "name": "eevee",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "134": {
+        "name": "vaporeon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "135": {
+        "name": "jolteon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "136": {
+        "name": "flareon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "137": {
+        "name": "porygon",
+        "evolution_chain": [
+            "porygon",
+            "porygon2",
+            "porygon-z"
+        ]
+    },
+    "138": {
+        "name": "omanyte",
+        "evolution_chain": [
+            "omanyte",
+            "omastar"
+        ]
+    },
+    "139": {
+        "name": "omastar",
+        "evolution_chain": [
+            "omanyte",
+            "omastar"
+        ]
+    },
+    "140": {
+        "name": "kabuto",
+        "evolution_chain": [
+            "kabuto",
+            "kabutops"
+        ]
+    },
+    "141": {
+        "name": "kabutops",
+        "evolution_chain": [
+            "kabuto",
+            "kabutops"
+        ]
+    },
+    "142": {
+        "name": "aerodactyl",
+        "evolution_chain": [
+            "aerodactyl"
+        ]
+    },
+    "143": {
+        "name": "snorlax",
+        "evolution_chain": [
+            "munchlax",
+            "snorlax"
+        ]
+    },
+    "144": {
+        "name": "articuno",
+        "evolution_chain": [
+            "articuno"
+        ]
+    },
+    "145": {
+        "name": "zapdos",
+        "evolution_chain": [
+            "zapdos"
+        ]
+    },
+    "146": {
+        "name": "moltres",
+        "evolution_chain": [
+            "moltres"
+        ]
+    },
+    "147": {
+        "name": "dratini",
+        "evolution_chain": [
+            "dratini",
+            "dragonair",
+            "dragonite"
+        ]
+    },
+    "148": {
+        "name": "dragonair",
+        "evolution_chain": [
+            "dratini",
+            "dragonair",
+            "dragonite"
+        ]
+    },
+    "149": {
+        "name": "dragonite",
+        "evolution_chain": [
+            "dratini",
+            "dragonair",
+            "dragonite"
+        ]
+    },
+    "150": {
+        "name": "mewtwo",
+        "evolution_chain": [
+            "mewtwo"
+        ]
+    },
+    "151": {
+        "name": "mew",
+        "evolution_chain": [
+            "mew"
+        ]
+    },
+    "152": {
+        "name": "chikorita",
+        "evolution_chain": [
+            "chikorita",
+            "bayleef",
+            "meganium"
+        ]
+    },
+    "153": {
+        "name": "bayleef",
+        "evolution_chain": [
+            "chikorita",
+            "bayleef",
+            "meganium"
+        ]
+    },
+    "154": {
+        "name": "meganium",
+        "evolution_chain": [
+            "chikorita",
+            "bayleef",
+            "meganium"
+        ]
+    },
+    "155": {
+        "name": "cyndaquil",
+        "evolution_chain": [
+            "cyndaquil",
+            "quilava",
+            "typhlosion"
+        ]
+    },
+    "156": {
+        "name": "quilava",
+        "evolution_chain": [
+            "cyndaquil",
+            "quilava",
+            "typhlosion"
+        ]
+    },
+    "157": {
+        "name": "typhlosion",
+        "evolution_chain": [
+            "cyndaquil",
+            "quilava",
+            "typhlosion"
+        ]
+    },
+    "158": {
+        "name": "totodile",
+        "evolution_chain": [
+            "totodile",
+            "croconaw",
+            "feraligatr"
+        ]
+    },
+    "159": {
+        "name": "croconaw",
+        "evolution_chain": [
+            "totodile",
+            "croconaw",
+            "feraligatr"
+        ]
+    },
+    "160": {
+        "name": "feraligatr",
+        "evolution_chain": [
+            "totodile",
+            "croconaw",
+            "feraligatr"
+        ]
+    },
+    "161": {
+        "name": "sentret",
+        "evolution_chain": [
+            "sentret",
+            "furret"
+        ]
+    },
+    "162": {
+        "name": "furret",
+        "evolution_chain": [
+            "sentret",
+            "furret"
+        ]
+    },
+    "163": {
+        "name": "hoothoot",
+        "evolution_chain": [
+            "hoothoot",
+            "noctowl"
+        ]
+    },
+    "164": {
+        "name": "noctowl",
+        "evolution_chain": [
+            "hoothoot",
+            "noctowl"
+        ]
+    },
+    "165": {
+        "name": "ledyba",
+        "evolution_chain": [
+            "ledyba",
+            "ledian"
+        ]
+    },
+    "166": {
+        "name": "ledian",
+        "evolution_chain": [
+            "ledyba",
+            "ledian"
+        ]
+    },
+    "167": {
+        "name": "spinarak",
+        "evolution_chain": [
+            "spinarak",
+            "ariados"
+        ]
+    },
+    "168": {
+        "name": "ariados",
+        "evolution_chain": [
+            "spinarak",
+            "ariados"
+        ]
+    },
+    "169": {
+        "name": "crobat",
+        "evolution_chain": [
+            "zubat",
+            "golbat",
+            "crobat"
+        ]
+    },
+    "170": {
+        "name": "chinchou",
+        "evolution_chain": [
+            "chinchou",
+            "lanturn"
+        ]
+    },
+    "171": {
+        "name": "lanturn",
+        "evolution_chain": [
+            "chinchou",
+            "lanturn"
+        ]
+    },
+    "172": {
+        "name": "pichu",
+        "evolution_chain": [
+            "pichu",
+            "pikachu",
+            "raichu"
+        ]
+    },
+    "173": {
+        "name": "cleffa",
+        "evolution_chain": [
+            "cleffa",
+            "clefairy",
+            "clefable"
+        ]
+    },
+    "174": {
+        "name": "igglybuff",
+        "evolution_chain": [
+            "igglybuff",
+            "jigglypuff",
+            "wigglytuff"
+        ]
+    },
+    "175": {
+        "name": "togepi",
+        "evolution_chain": [
+            "togepi",
+            "togetic",
+            "togekiss"
+        ]
+    },
+    "176": {
+        "name": "togetic",
+        "evolution_chain": [
+            "togepi",
+            "togetic",
+            "togekiss"
+        ]
+    },
+    "177": {
+        "name": "natu",
+        "evolution_chain": [
+            "natu",
+            "xatu"
+        ]
+    },
+    "178": {
+        "name": "xatu",
+        "evolution_chain": [
+            "natu",
+            "xatu"
+        ]
+    },
+    "179": {
+        "name": "mareep",
+        "evolution_chain": [
+            "mareep",
+            "flaaffy",
+            "ampharos"
+        ]
+    },
+    "180": {
+        "name": "flaaffy",
+        "evolution_chain": [
+            "mareep",
+            "flaaffy",
+            "ampharos"
+        ]
+    },
+    "181": {
+        "name": "ampharos",
+        "evolution_chain": [
+            "mareep",
+            "flaaffy",
+            "ampharos"
+        ]
+    },
+    "182": {
+        "name": "bellossom",
+        "evolution_chain": [
+            "oddish",
+            "gloom",
+            "vileplume",
+            "bellossom"
+        ]
+    },
+    "183": {
+        "name": "marill",
+        "evolution_chain": [
+            "azurill",
+            "marill",
+            "azumarill"
+        ]
+    },
+    "184": {
+        "name": "azumarill",
+        "evolution_chain": [
+            "azurill",
+            "marill",
+            "azumarill"
+        ]
+    },
+    "185": {
+        "name": "sudowoodo",
+        "evolution_chain": [
+            "bonsly",
+            "sudowoodo"
+        ]
+    },
+    "186": {
+        "name": "politoed",
+        "evolution_chain": [
+            "poliwag",
+            "poliwhirl",
+            "poliwrath",
+            "politoed"
+        ]
+    },
+    "187": {
+        "name": "hoppip",
+        "evolution_chain": [
+            "hoppip",
+            "skiploom",
+            "jumpluff"
+        ]
+    },
+    "188": {
+        "name": "skiploom",
+        "evolution_chain": [
+            "hoppip",
+            "skiploom",
+            "jumpluff"
+        ]
+    },
+    "189": {
+        "name": "jumpluff",
+        "evolution_chain": [
+            "hoppip",
+            "skiploom",
+            "jumpluff"
+        ]
+    },
+    "190": {
+        "name": "aipom",
+        "evolution_chain": [
+            "aipom",
+            "ambipom"
+        ]
+    },
+    "191": {
+        "name": "sunkern",
+        "evolution_chain": [
+            "sunkern",
+            "sunflora"
+        ]
+    },
+    "192": {
+        "name": "sunflora",
+        "evolution_chain": [
+            "sunkern",
+            "sunflora"
+        ]
+    },
+    "193": {
+        "name": "yanma",
+        "evolution_chain": [
+            "yanma",
+            "yanmega"
+        ]
+    },
+    "194": {
+        "name": "wooper",
+        "evolution_chain": [
+            "wooper",
+            "quagsire",
+            "clodsire"
+        ]
+    },
+    "195": {
+        "name": "quagsire",
+        "evolution_chain": [
+            "wooper",
+            "quagsire",
+            "clodsire"
+        ]
+    },
+    "196": {
+        "name": "espeon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "197": {
+        "name": "umbreon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "198": {
+        "name": "murkrow",
+        "evolution_chain": [
+            "murkrow",
+            "honchkrow"
+        ]
+    },
+    "199": {
+        "name": "slowking",
+        "evolution_chain": [
+            "slowpoke",
+            "slowbro",
+            "slowking"
+        ]
+    },
+    "200": {
+        "name": "misdreavus",
+        "evolution_chain": [
+            "misdreavus",
+            "mismagius"
+        ]
+    },
+    "201": {
+        "name": "unown",
+        "evolution_chain": [
+            "unown"
+        ]
+    },
+    "202": {
+        "name": "wobbuffet",
+        "evolution_chain": [
+            "wynaut",
+            "wobbuffet"
+        ]
+    },
+    "203": {
+        "name": "girafarig",
+        "evolution_chain": [
+            "girafarig",
+            "farigiraf"
+        ]
+    },
+    "204": {
+        "name": "pineco",
+        "evolution_chain": [
+            "pineco",
+            "forretress"
+        ]
+    },
+    "205": {
+        "name": "forretress",
+        "evolution_chain": [
+            "pineco",
+            "forretress"
+        ]
+    },
+    "206": {
+        "name": "dunsparce",
+        "evolution_chain": [
+            "dunsparce",
+            "dudunsparce"
+        ]
+    },
+    "207": {
+        "name": "gligar",
+        "evolution_chain": [
+            "gligar",
+            "gliscor"
+        ]
+    },
+    "208": {
+        "name": "steelix",
+        "evolution_chain": [
+            "onix",
+            "steelix"
+        ]
+    },
+    "209": {
+        "name": "snubbull",
+        "evolution_chain": [
+            "snubbull",
+            "granbull"
+        ]
+    },
+    "210": {
+        "name": "granbull",
+        "evolution_chain": [
+            "snubbull",
+            "granbull"
+        ]
+    },
+    "211": {
+        "name": "qwilfish",
+        "evolution_chain": [
+            "qwilfish",
+            "overqwil"
+        ]
+    },
+    "212": {
+        "name": "scizor",
+        "evolution_chain": [
+            "scyther",
+            "scizor",
+            "kleavor"
+        ]
+    },
+    "213": {
+        "name": "shuckle",
+        "evolution_chain": [
+            "shuckle"
+        ]
+    },
+    "214": {
+        "name": "heracross",
+        "evolution_chain": [
+            "heracross"
+        ]
+    },
+    "215": {
+        "name": "sneasel",
+        "evolution_chain": [
+            "sneasel",
+            "weavile",
+            "sneasler"
+        ]
+    },
+    "216": {
+        "name": "teddiursa",
+        "evolution_chain": [
+            "teddiursa",
+            "ursaring",
+            "ursaluna"
+        ]
+    },
+    "217": {
+        "name": "ursaring",
+        "evolution_chain": [
+            "teddiursa",
+            "ursaring",
+            "ursaluna"
+        ]
+    },
+    "218": {
+        "name": "slugma",
+        "evolution_chain": [
+            "slugma",
+            "magcargo"
+        ]
+    },
+    "219": {
+        "name": "magcargo",
+        "evolution_chain": [
+            "slugma",
+            "magcargo"
+        ]
+    },
+    "220": {
+        "name": "swinub",
+        "evolution_chain": [
+            "swinub",
+            "piloswine",
+            "mamoswine"
+        ]
+    },
+    "221": {
+        "name": "piloswine",
+        "evolution_chain": [
+            "swinub",
+            "piloswine",
+            "mamoswine"
+        ]
+    },
+    "222": {
+        "name": "corsola",
+        "evolution_chain": [
+            "corsola",
+            "cursola"
+        ]
+    },
+    "223": {
+        "name": "remoraid",
+        "evolution_chain": [
+            "remoraid",
+            "octillery"
+        ]
+    },
+    "224": {
+        "name": "octillery",
+        "evolution_chain": [
+            "remoraid",
+            "octillery"
+        ]
+    },
+    "225": {
+        "name": "delibird",
+        "evolution_chain": [
+            "delibird"
+        ]
+    },
+    "226": {
+        "name": "mantine",
+        "evolution_chain": [
+            "mantyke",
+            "mantine"
+        ]
+    },
+    "227": {
+        "name": "skarmory",
+        "evolution_chain": [
+            "skarmory"
+        ]
+    },
+    "228": {
+        "name": "houndour",
+        "evolution_chain": [
+            "houndour",
+            "houndoom"
+        ]
+    },
+    "229": {
+        "name": "houndoom",
+        "evolution_chain": [
+            "houndour",
+            "houndoom"
+        ]
+    },
+    "230": {
+        "name": "kingdra",
+        "evolution_chain": [
+            "horsea",
+            "seadra",
+            "kingdra"
+        ]
+    },
+    "231": {
+        "name": "phanpy",
+        "evolution_chain": [
+            "phanpy",
+            "donphan"
+        ]
+    },
+    "232": {
+        "name": "donphan",
+        "evolution_chain": [
+            "phanpy",
+            "donphan"
+        ]
+    },
+    "233": {
+        "name": "porygon2",
+        "evolution_chain": [
+            "porygon",
+            "porygon2",
+            "porygon-z"
+        ]
+    },
+    "234": {
+        "name": "stantler",
+        "evolution_chain": [
+            "stantler",
+            "wyrdeer"
+        ]
+    },
+    "235": {
+        "name": "smeargle",
+        "evolution_chain": [
+            "smeargle"
+        ]
+    },
+    "236": {
+        "name": "tyrogue",
+        "evolution_chain": [
+            "tyrogue",
+            "hitmonlee",
+            "hitmonchan",
+            "hitmontop"
+        ]
+    },
+    "237": {
+        "name": "hitmontop",
+        "evolution_chain": [
+            "tyrogue",
+            "hitmonlee",
+            "hitmonchan",
+            "hitmontop"
+        ]
+    },
+    "238": {
+        "name": "smoochum",
+        "evolution_chain": [
+            "smoochum",
+            "jynx"
+        ]
+    },
+    "239": {
+        "name": "elekid",
+        "evolution_chain": [
+            "elekid",
+            "electabuzz",
+            "electivire"
+        ]
+    },
+    "240": {
+        "name": "magby",
+        "evolution_chain": [
+            "magby",
+            "magmar",
+            "magmortar"
+        ]
+    },
+    "241": {
+        "name": "miltank",
+        "evolution_chain": [
+            "miltank"
+        ]
+    },
+    "242": {
+        "name": "blissey",
+        "evolution_chain": [
+            "happiny",
+            "chansey",
+            "blissey"
+        ]
+    },
+    "243": {
+        "name": "raikou",
+        "evolution_chain": [
+            "raikou"
+        ]
+    },
+    "244": {
+        "name": "entei",
+        "evolution_chain": [
+            "entei"
+        ]
+    },
+    "245": {
+        "name": "suicune",
+        "evolution_chain": [
+            "suicune"
+        ]
+    },
+    "246": {
+        "name": "larvitar",
+        "evolution_chain": [
+            "larvitar",
+            "pupitar",
+            "tyranitar"
+        ]
+    },
+    "247": {
+        "name": "pupitar",
+        "evolution_chain": [
+            "larvitar",
+            "pupitar",
+            "tyranitar"
+        ]
+    },
+    "248": {
+        "name": "tyranitar",
+        "evolution_chain": [
+            "larvitar",
+            "pupitar",
+            "tyranitar"
+        ]
+    },
+    "249": {
+        "name": "lugia",
+        "evolution_chain": [
+            "lugia"
+        ]
+    },
+    "250": {
+        "name": "ho-oh",
+        "evolution_chain": [
+            "ho-oh"
+        ]
+    },
+    "251": {
+        "name": "celebi",
+        "evolution_chain": [
+            "celebi"
+        ]
+    },
+    "252": {
+        "name": "treecko",
+        "evolution_chain": [
+            "treecko",
+            "grovyle",
+            "sceptile"
+        ]
+    },
+    "253": {
+        "name": "grovyle",
+        "evolution_chain": [
+            "treecko",
+            "grovyle",
+            "sceptile"
+        ]
+    },
+    "254": {
+        "name": "sceptile",
+        "evolution_chain": [
+            "treecko",
+            "grovyle",
+            "sceptile"
+        ]
+    },
+    "255": {
+        "name": "torchic",
+        "evolution_chain": [
+            "torchic",
+            "combusken",
+            "blaziken"
+        ]
+    },
+    "256": {
+        "name": "combusken",
+        "evolution_chain": [
+            "torchic",
+            "combusken",
+            "blaziken"
+        ]
+    },
+    "257": {
+        "name": "blaziken",
+        "evolution_chain": [
+            "torchic",
+            "combusken",
+            "blaziken"
+        ]
+    },
+    "258": {
+        "name": "mudkip",
+        "evolution_chain": [
+            "mudkip",
+            "marshtomp",
+            "swampert"
+        ]
+    },
+    "259": {
+        "name": "marshtomp",
+        "evolution_chain": [
+            "mudkip",
+            "marshtomp",
+            "swampert"
+        ]
+    },
+    "260": {
+        "name": "swampert",
+        "evolution_chain": [
+            "mudkip",
+            "marshtomp",
+            "swampert"
+        ]
+    },
+    "261": {
+        "name": "poochyena",
+        "evolution_chain": [
+            "poochyena",
+            "mightyena"
+        ]
+    },
+    "262": {
+        "name": "mightyena",
+        "evolution_chain": [
+            "poochyena",
+            "mightyena"
+        ]
+    },
+    "263": {
+        "name": "zigzagoon",
+        "evolution_chain": [
+            "zigzagoon",
+            "linoone",
+            "obstagoon"
+        ]
+    },
+    "264": {
+        "name": "linoone",
+        "evolution_chain": [
+            "zigzagoon",
+            "linoone",
+            "obstagoon"
+        ]
+    },
+    "265": {
+        "name": "wurmple",
+        "evolution_chain": [
+            "wurmple",
+            "silcoon",
+            "beautifly",
+            "cascoon",
+            "dustox"
+        ]
+    },
+    "266": {
+        "name": "silcoon",
+        "evolution_chain": [
+            "wurmple",
+            "silcoon",
+            "beautifly",
+            "cascoon",
+            "dustox"
+        ]
+    },
+    "267": {
+        "name": "beautifly",
+        "evolution_chain": [
+            "wurmple",
+            "silcoon",
+            "beautifly",
+            "cascoon",
+            "dustox"
+        ]
+    },
+    "268": {
+        "name": "cascoon",
+        "evolution_chain": [
+            "wurmple",
+            "silcoon",
+            "beautifly",
+            "cascoon",
+            "dustox"
+        ]
+    },
+    "269": {
+        "name": "dustox",
+        "evolution_chain": [
+            "wurmple",
+            "silcoon",
+            "beautifly",
+            "cascoon",
+            "dustox"
+        ]
+    },
+    "270": {
+        "name": "lotad",
+        "evolution_chain": [
+            "lotad",
+            "lombre",
+            "ludicolo"
+        ]
+    },
+    "271": {
+        "name": "lombre",
+        "evolution_chain": [
+            "lotad",
+            "lombre",
+            "ludicolo"
+        ]
+    },
+    "272": {
+        "name": "ludicolo",
+        "evolution_chain": [
+            "lotad",
+            "lombre",
+            "ludicolo"
+        ]
+    },
+    "273": {
+        "name": "seedot",
+        "evolution_chain": [
+            "seedot",
+            "nuzleaf",
+            "shiftry"
+        ]
+    },
+    "274": {
+        "name": "nuzleaf",
+        "evolution_chain": [
+            "seedot",
+            "nuzleaf",
+            "shiftry"
+        ]
+    },
+    "275": {
+        "name": "shiftry",
+        "evolution_chain": [
+            "seedot",
+            "nuzleaf",
+            "shiftry"
+        ]
+    },
+    "276": {
+        "name": "taillow",
+        "evolution_chain": [
+            "taillow",
+            "swellow"
+        ]
+    },
+    "277": {
+        "name": "swellow",
+        "evolution_chain": [
+            "taillow",
+            "swellow"
+        ]
+    },
+    "278": {
+        "name": "wingull",
+        "evolution_chain": [
+            "wingull",
+            "pelipper"
+        ]
+    },
+    "279": {
+        "name": "pelipper",
+        "evolution_chain": [
+            "wingull",
+            "pelipper"
+        ]
+    },
+    "280": {
+        "name": "ralts",
+        "evolution_chain": [
+            "ralts",
+            "kirlia",
+            "gardevoir",
+            "gallade"
+        ]
+    },
+    "281": {
+        "name": "kirlia",
+        "evolution_chain": [
+            "ralts",
+            "kirlia",
+            "gardevoir",
+            "gallade"
+        ]
+    },
+    "282": {
+        "name": "gardevoir",
+        "evolution_chain": [
+            "ralts",
+            "kirlia",
+            "gardevoir",
+            "gallade"
+        ]
+    },
+    "283": {
+        "name": "surskit",
+        "evolution_chain": [
+            "surskit",
+            "masquerain"
+        ]
+    },
+    "284": {
+        "name": "masquerain",
+        "evolution_chain": [
+            "surskit",
+            "masquerain"
+        ]
+    },
+    "285": {
+        "name": "shroomish",
+        "evolution_chain": [
+            "shroomish",
+            "breloom"
+        ]
+    },
+    "286": {
+        "name": "breloom",
+        "evolution_chain": [
+            "shroomish",
+            "breloom"
+        ]
+    },
+    "287": {
+        "name": "slakoth",
+        "evolution_chain": [
+            "slakoth",
+            "vigoroth",
+            "slaking"
+        ]
+    },
+    "288": {
+        "name": "vigoroth",
+        "evolution_chain": [
+            "slakoth",
+            "vigoroth",
+            "slaking"
+        ]
+    },
+    "289": {
+        "name": "slaking",
+        "evolution_chain": [
+            "slakoth",
+            "vigoroth",
+            "slaking"
+        ]
+    },
+    "290": {
+        "name": "nincada",
+        "evolution_chain": [
+            "nincada",
+            "ninjask",
+            "shedinja"
+        ]
+    },
+    "291": {
+        "name": "ninjask",
+        "evolution_chain": [
+            "nincada",
+            "ninjask",
+            "shedinja"
+        ]
+    },
+    "292": {
+        "name": "shedinja",
+        "evolution_chain": [
+            "nincada",
+            "ninjask",
+            "shedinja"
+        ]
+    },
+    "293": {
+        "name": "whismur",
+        "evolution_chain": [
+            "whismur",
+            "loudred",
+            "exploud"
+        ]
+    },
+    "294": {
+        "name": "loudred",
+        "evolution_chain": [
+            "whismur",
+            "loudred",
+            "exploud"
+        ]
+    },
+    "295": {
+        "name": "exploud",
+        "evolution_chain": [
+            "whismur",
+            "loudred",
+            "exploud"
+        ]
+    },
+    "296": {
+        "name": "makuhita",
+        "evolution_chain": [
+            "makuhita",
+            "hariyama"
+        ]
+    },
+    "297": {
+        "name": "hariyama",
+        "evolution_chain": [
+            "makuhita",
+            "hariyama"
+        ]
+    },
+    "298": {
+        "name": "azurill",
+        "evolution_chain": [
+            "azurill",
+            "marill",
+            "azumarill"
+        ]
+    },
+    "299": {
+        "name": "nosepass",
+        "evolution_chain": [
+            "nosepass",
+            "probopass"
+        ]
+    },
+    "300": {
+        "name": "skitty",
+        "evolution_chain": [
+            "skitty",
+            "delcatty"
+        ]
+    },
+    "301": {
+        "name": "delcatty",
+        "evolution_chain": [
+            "skitty",
+            "delcatty"
+        ]
+    },
+    "302": {
+        "name": "sableye",
+        "evolution_chain": [
+            "sableye"
+        ]
+    },
+    "303": {
+        "name": "mawile",
+        "evolution_chain": [
+            "mawile"
+        ]
+    },
+    "304": {
+        "name": "aron",
+        "evolution_chain": [
+            "aron",
+            "lairon",
+            "aggron"
+        ]
+    },
+    "305": {
+        "name": "lairon",
+        "evolution_chain": [
+            "aron",
+            "lairon",
+            "aggron"
+        ]
+    },
+    "306": {
+        "name": "aggron",
+        "evolution_chain": [
+            "aron",
+            "lairon",
+            "aggron"
+        ]
+    },
+    "307": {
+        "name": "meditite",
+        "evolution_chain": [
+            "meditite",
+            "medicham"
+        ]
+    },
+    "308": {
+        "name": "medicham",
+        "evolution_chain": [
+            "meditite",
+            "medicham"
+        ]
+    },
+    "309": {
+        "name": "electrike",
+        "evolution_chain": [
+            "electrike",
+            "manectric"
+        ]
+    },
+    "310": {
+        "name": "manectric",
+        "evolution_chain": [
+            "electrike",
+            "manectric"
+        ]
+    },
+    "311": {
+        "name": "plusle",
+        "evolution_chain": [
+            "plusle"
+        ]
+    },
+    "312": {
+        "name": "minun",
+        "evolution_chain": [
+            "minun"
+        ]
+    },
+    "313": {
+        "name": "volbeat",
+        "evolution_chain": [
+            "volbeat"
+        ]
+    },
+    "314": {
+        "name": "illumise",
+        "evolution_chain": [
+            "illumise"
+        ]
+    },
+    "315": {
+        "name": "roselia",
+        "evolution_chain": [
+            "budew",
+            "roselia",
+            "roserade"
+        ]
+    },
+    "316": {
+        "name": "gulpin",
+        "evolution_chain": [
+            "gulpin",
+            "swalot"
+        ]
+    },
+    "317": {
+        "name": "swalot",
+        "evolution_chain": [
+            "gulpin",
+            "swalot"
+        ]
+    },
+    "318": {
+        "name": "carvanha",
+        "evolution_chain": [
+            "carvanha",
+            "sharpedo"
+        ]
+    },
+    "319": {
+        "name": "sharpedo",
+        "evolution_chain": [
+            "carvanha",
+            "sharpedo"
+        ]
+    },
+    "320": {
+        "name": "wailmer",
+        "evolution_chain": [
+            "wailmer",
+            "wailord"
+        ]
+    },
+    "321": {
+        "name": "wailord",
+        "evolution_chain": [
+            "wailmer",
+            "wailord"
+        ]
+    },
+    "322": {
+        "name": "numel",
+        "evolution_chain": [
+            "numel",
+            "camerupt"
+        ]
+    },
+    "323": {
+        "name": "camerupt",
+        "evolution_chain": [
+            "numel",
+            "camerupt"
+        ]
+    },
+    "324": {
+        "name": "torkoal",
+        "evolution_chain": [
+            "torkoal"
+        ]
+    },
+    "325": {
+        "name": "spoink",
+        "evolution_chain": [
+            "spoink",
+            "grumpig"
+        ]
+    },
+    "326": {
+        "name": "grumpig",
+        "evolution_chain": [
+            "spoink",
+            "grumpig"
+        ]
+    },
+    "327": {
+        "name": "spinda",
+        "evolution_chain": [
+            "spinda"
+        ]
+    },
+    "328": {
+        "name": "trapinch",
+        "evolution_chain": [
+            "trapinch",
+            "vibrava",
+            "flygon"
+        ]
+    },
+    "329": {
+        "name": "vibrava",
+        "evolution_chain": [
+            "trapinch",
+            "vibrava",
+            "flygon"
+        ]
+    },
+    "330": {
+        "name": "flygon",
+        "evolution_chain": [
+            "trapinch",
+            "vibrava",
+            "flygon"
+        ]
+    },
+    "331": {
+        "name": "cacnea",
+        "evolution_chain": [
+            "cacnea",
+            "cacturne"
+        ]
+    },
+    "332": {
+        "name": "cacturne",
+        "evolution_chain": [
+            "cacnea",
+            "cacturne"
+        ]
+    },
+    "333": {
+        "name": "swablu",
+        "evolution_chain": [
+            "swablu",
+            "altaria"
+        ]
+    },
+    "334": {
+        "name": "altaria",
+        "evolution_chain": [
+            "swablu",
+            "altaria"
+        ]
+    },
+    "335": {
+        "name": "zangoose",
+        "evolution_chain": [
+            "zangoose"
+        ]
+    },
+    "336": {
+        "name": "seviper",
+        "evolution_chain": [
+            "seviper"
+        ]
+    },
+    "337": {
+        "name": "lunatone",
+        "evolution_chain": [
+            "lunatone"
+        ]
+    },
+    "338": {
+        "name": "solrock",
+        "evolution_chain": [
+            "solrock"
+        ]
+    },
+    "339": {
+        "name": "barboach",
+        "evolution_chain": [
+            "barboach",
+            "whiscash"
+        ]
+    },
+    "340": {
+        "name": "whiscash",
+        "evolution_chain": [
+            "barboach",
+            "whiscash"
+        ]
+    },
+    "341": {
+        "name": "corphish",
+        "evolution_chain": [
+            "corphish",
+            "crawdaunt"
+        ]
+    },
+    "342": {
+        "name": "crawdaunt",
+        "evolution_chain": [
+            "corphish",
+            "crawdaunt"
+        ]
+    },
+    "343": {
+        "name": "baltoy",
+        "evolution_chain": [
+            "baltoy",
+            "claydol"
+        ]
+    },
+    "344": {
+        "name": "claydol",
+        "evolution_chain": [
+            "baltoy",
+            "claydol"
+        ]
+    },
+    "345": {
+        "name": "lileep",
+        "evolution_chain": [
+            "lileep",
+            "cradily"
+        ]
+    },
+    "346": {
+        "name": "cradily",
+        "evolution_chain": [
+            "lileep",
+            "cradily"
+        ]
+    },
+    "347": {
+        "name": "anorith",
+        "evolution_chain": [
+            "anorith",
+            "armaldo"
+        ]
+    },
+    "348": {
+        "name": "armaldo",
+        "evolution_chain": [
+            "anorith",
+            "armaldo"
+        ]
+    },
+    "349": {
+        "name": "feebas",
+        "evolution_chain": [
+            "feebas",
+            "milotic"
+        ]
+    },
+    "350": {
+        "name": "milotic",
+        "evolution_chain": [
+            "feebas",
+            "milotic"
+        ]
+    },
+    "351": {
+        "name": "castform",
+        "evolution_chain": [
+            "castform"
+        ]
+    },
+    "352": {
+        "name": "kecleon",
+        "evolution_chain": [
+            "kecleon"
+        ]
+    },
+    "353": {
+        "name": "shuppet",
+        "evolution_chain": [
+            "shuppet",
+            "banette"
+        ]
+    },
+    "354": {
+        "name": "banette",
+        "evolution_chain": [
+            "shuppet",
+            "banette"
+        ]
+    },
+    "355": {
+        "name": "duskull",
+        "evolution_chain": [
+            "duskull",
+            "dusclops",
+            "dusknoir"
+        ]
+    },
+    "356": {
+        "name": "dusclops",
+        "evolution_chain": [
+            "duskull",
+            "dusclops",
+            "dusknoir"
+        ]
+    },
+    "357": {
+        "name": "tropius",
+        "evolution_chain": [
+            "tropius"
+        ]
+    },
+    "358": {
+        "name": "chimecho",
+        "evolution_chain": [
+            "chingling",
+            "chimecho"
+        ]
+    },
+    "359": {
+        "name": "absol",
+        "evolution_chain": [
+            "absol"
+        ]
+    },
+    "360": {
+        "name": "wynaut",
+        "evolution_chain": [
+            "wynaut",
+            "wobbuffet"
+        ]
+    },
+    "361": {
+        "name": "snorunt",
+        "evolution_chain": [
+            "snorunt",
+            "glalie",
+            "froslass"
+        ]
+    },
+    "362": {
+        "name": "glalie",
+        "evolution_chain": [
+            "snorunt",
+            "glalie",
+            "froslass"
+        ]
+    },
+    "363": {
+        "name": "spheal",
+        "evolution_chain": [
+            "spheal",
+            "sealeo",
+            "walrein"
+        ]
+    },
+    "364": {
+        "name": "sealeo",
+        "evolution_chain": [
+            "spheal",
+            "sealeo",
+            "walrein"
+        ]
+    },
+    "365": {
+        "name": "walrein",
+        "evolution_chain": [
+            "spheal",
+            "sealeo",
+            "walrein"
+        ]
+    },
+    "366": {
+        "name": "clamperl",
+        "evolution_chain": [
+            "clamperl",
+            "huntail",
+            "gorebyss"
+        ]
+    },
+    "367": {
+        "name": "huntail",
+        "evolution_chain": [
+            "clamperl",
+            "huntail",
+            "gorebyss"
+        ]
+    },
+    "368": {
+        "name": "gorebyss",
+        "evolution_chain": [
+            "clamperl",
+            "huntail",
+            "gorebyss"
+        ]
+    },
+    "369": {
+        "name": "relicanth",
+        "evolution_chain": [
+            "relicanth"
+        ]
+    },
+    "370": {
+        "name": "luvdisc",
+        "evolution_chain": [
+            "luvdisc"
+        ]
+    },
+    "371": {
+        "name": "bagon",
+        "evolution_chain": [
+            "bagon",
+            "shelgon",
+            "salamence"
+        ]
+    },
+    "372": {
+        "name": "shelgon",
+        "evolution_chain": [
+            "bagon",
+            "shelgon",
+            "salamence"
+        ]
+    },
+    "373": {
+        "name": "salamence",
+        "evolution_chain": [
+            "bagon",
+            "shelgon",
+            "salamence"
+        ]
+    },
+    "374": {
+        "name": "beldum",
+        "evolution_chain": [
+            "beldum",
+            "metang",
+            "metagross"
+        ]
+    },
+    "375": {
+        "name": "metang",
+        "evolution_chain": [
+            "beldum",
+            "metang",
+            "metagross"
+        ]
+    },
+    "376": {
+        "name": "metagross",
+        "evolution_chain": [
+            "beldum",
+            "metang",
+            "metagross"
+        ]
+    },
+    "377": {
+        "name": "regirock",
+        "evolution_chain": [
+            "regirock"
+        ]
+    },
+    "378": {
+        "name": "regice",
+        "evolution_chain": [
+            "regice"
+        ]
+    },
+    "379": {
+        "name": "registeel",
+        "evolution_chain": [
+            "registeel"
+        ]
+    },
+    "380": {
+        "name": "latias",
+        "evolution_chain": [
+            "latias"
+        ]
+    },
+    "381": {
+        "name": "latios",
+        "evolution_chain": [
+            "latios"
+        ]
+    },
+    "382": {
+        "name": "kyogre",
+        "evolution_chain": [
+            "kyogre"
+        ]
+    },
+    "383": {
+        "name": "groudon",
+        "evolution_chain": [
+            "groudon"
+        ]
+    },
+    "384": {
+        "name": "rayquaza",
+        "evolution_chain": [
+            "rayquaza"
+        ]
+    },
+    "385": {
+        "name": "jirachi",
+        "evolution_chain": [
+            "jirachi"
+        ]
+    },
+    "386": {
+        "name": "deoxys",
+        "evolution_chain": [
+            "deoxys"
+        ]
+    },
+    "387": {
+        "name": "turtwig",
+        "evolution_chain": [
+            "turtwig",
+            "grotle",
+            "torterra"
+        ]
+    },
+    "388": {
+        "name": "grotle",
+        "evolution_chain": [
+            "turtwig",
+            "grotle",
+            "torterra"
+        ]
+    },
+    "389": {
+        "name": "torterra",
+        "evolution_chain": [
+            "turtwig",
+            "grotle",
+            "torterra"
+        ]
+    },
+    "390": {
+        "name": "chimchar",
+        "evolution_chain": [
+            "chimchar",
+            "monferno",
+            "infernape"
+        ]
+    },
+    "391": {
+        "name": "monferno",
+        "evolution_chain": [
+            "chimchar",
+            "monferno",
+            "infernape"
+        ]
+    },
+    "392": {
+        "name": "infernape",
+        "evolution_chain": [
+            "chimchar",
+            "monferno",
+            "infernape"
+        ]
+    },
+    "393": {
+        "name": "piplup",
+        "evolution_chain": [
+            "piplup",
+            "prinplup",
+            "empoleon"
+        ]
+    },
+    "394": {
+        "name": "prinplup",
+        "evolution_chain": [
+            "piplup",
+            "prinplup",
+            "empoleon"
+        ]
+    },
+    "395": {
+        "name": "empoleon",
+        "evolution_chain": [
+            "piplup",
+            "prinplup",
+            "empoleon"
+        ]
+    },
+    "396": {
+        "name": "starly",
+        "evolution_chain": [
+            "starly",
+            "staravia",
+            "staraptor"
+        ]
+    },
+    "397": {
+        "name": "staravia",
+        "evolution_chain": [
+            "starly",
+            "staravia",
+            "staraptor"
+        ]
+    },
+    "398": {
+        "name": "staraptor",
+        "evolution_chain": [
+            "starly",
+            "staravia",
+            "staraptor"
+        ]
+    },
+    "399": {
+        "name": "bidoof",
+        "evolution_chain": [
+            "bidoof",
+            "bibarel"
+        ]
+    },
+    "400": {
+        "name": "bibarel",
+        "evolution_chain": [
+            "bidoof",
+            "bibarel"
+        ]
+    },
+    "401": {
+        "name": "kricketot",
+        "evolution_chain": [
+            "kricketot",
+            "kricketune"
+        ]
+    },
+    "402": {
+        "name": "kricketune",
+        "evolution_chain": [
+            "kricketot",
+            "kricketune"
+        ]
+    },
+    "403": {
+        "name": "shinx",
+        "evolution_chain": [
+            "shinx",
+            "luxio",
+            "luxray"
+        ]
+    },
+    "404": {
+        "name": "luxio",
+        "evolution_chain": [
+            "shinx",
+            "luxio",
+            "luxray"
+        ]
+    },
+    "405": {
+        "name": "luxray",
+        "evolution_chain": [
+            "shinx",
+            "luxio",
+            "luxray"
+        ]
+    },
+    "406": {
+        "name": "budew",
+        "evolution_chain": [
+            "budew",
+            "roselia",
+            "roserade"
+        ]
+    },
+    "407": {
+        "name": "roserade",
+        "evolution_chain": [
+            "budew",
+            "roselia",
+            "roserade"
+        ]
+    },
+    "408": {
+        "name": "cranidos",
+        "evolution_chain": [
+            "cranidos",
+            "rampardos"
+        ]
+    },
+    "409": {
+        "name": "rampardos",
+        "evolution_chain": [
+            "cranidos",
+            "rampardos"
+        ]
+    },
+    "410": {
+        "name": "shieldon",
+        "evolution_chain": [
+            "shieldon",
+            "bastiodon"
+        ]
+    },
+    "411": {
+        "name": "bastiodon",
+        "evolution_chain": [
+            "shieldon",
+            "bastiodon"
+        ]
+    },
+    "412": {
+        "name": "burmy",
+        "evolution_chain": [
+            "burmy",
+            "wormadam",
+            "mothim"
+        ]
+    },
+    "413": {
+        "name": "wormadam",
+        "evolution_chain": [
+            "burmy",
+            "wormadam",
+            "mothim"
+        ]
+    },
+    "414": {
+        "name": "mothim",
+        "evolution_chain": [
+            "burmy",
+            "wormadam",
+            "mothim"
+        ]
+    },
+    "415": {
+        "name": "combee",
+        "evolution_chain": [
+            "combee",
+            "vespiquen"
+        ]
+    },
+    "416": {
+        "name": "vespiquen",
+        "evolution_chain": [
+            "combee",
+            "vespiquen"
+        ]
+    },
+    "417": {
+        "name": "pachirisu",
+        "evolution_chain": [
+            "pachirisu"
+        ]
+    },
+    "418": {
+        "name": "buizel",
+        "evolution_chain": [
+            "buizel",
+            "floatzel"
+        ]
+    },
+    "419": {
+        "name": "floatzel",
+        "evolution_chain": [
+            "buizel",
+            "floatzel"
+        ]
+    },
+    "420": {
+        "name": "cherubi",
+        "evolution_chain": [
+            "cherubi",
+            "cherrim"
+        ]
+    },
+    "421": {
+        "name": "cherrim",
+        "evolution_chain": [
+            "cherubi",
+            "cherrim"
+        ]
+    },
+    "422": {
+        "name": "shellos",
+        "evolution_chain": [
+            "shellos",
+            "gastrodon"
+        ]
+    },
+    "423": {
+        "name": "gastrodon",
+        "evolution_chain": [
+            "shellos",
+            "gastrodon"
+        ]
+    },
+    "424": {
+        "name": "ambipom",
+        "evolution_chain": [
+            "aipom",
+            "ambipom"
+        ]
+    },
+    "425": {
+        "name": "drifloon",
+        "evolution_chain": [
+            "drifloon",
+            "drifblim"
+        ]
+    },
+    "426": {
+        "name": "drifblim",
+        "evolution_chain": [
+            "drifloon",
+            "drifblim"
+        ]
+    },
+    "427": {
+        "name": "buneary",
+        "evolution_chain": [
+            "buneary",
+            "lopunny"
+        ]
+    },
+    "428": {
+        "name": "lopunny",
+        "evolution_chain": [
+            "buneary",
+            "lopunny"
+        ]
+    },
+    "429": {
+        "name": "mismagius",
+        "evolution_chain": [
+            "misdreavus",
+            "mismagius"
+        ]
+    },
+    "430": {
+        "name": "honchkrow",
+        "evolution_chain": [
+            "murkrow",
+            "honchkrow"
+        ]
+    },
+    "431": {
+        "name": "glameow",
+        "evolution_chain": [
+            "glameow",
+            "purugly"
+        ]
+    },
+    "432": {
+        "name": "purugly",
+        "evolution_chain": [
+            "glameow",
+            "purugly"
+        ]
+    },
+    "433": {
+        "name": "chingling",
+        "evolution_chain": [
+            "chingling",
+            "chimecho"
+        ]
+    },
+    "434": {
+        "name": "stunky",
+        "evolution_chain": [
+            "stunky",
+            "skuntank"
+        ]
+    },
+    "435": {
+        "name": "skuntank",
+        "evolution_chain": [
+            "stunky",
+            "skuntank"
+        ]
+    },
+    "436": {
+        "name": "bronzor",
+        "evolution_chain": [
+            "bronzor",
+            "bronzong"
+        ]
+    },
+    "437": {
+        "name": "bronzong",
+        "evolution_chain": [
+            "bronzor",
+            "bronzong"
+        ]
+    },
+    "438": {
+        "name": "bonsly",
+        "evolution_chain": [
+            "bonsly",
+            "sudowoodo"
+        ]
+    },
+    "439": {
+        "name": "mime-jr",
+        "evolution_chain": [
+            "mime-jr",
+            "mr-mime",
+            "mr-rime"
+        ]
+    },
+    "440": {
+        "name": "happiny",
+        "evolution_chain": [
+            "happiny",
+            "chansey",
+            "blissey"
+        ]
+    },
+    "441": {
+        "name": "chatot",
+        "evolution_chain": [
+            "chatot"
+        ]
+    },
+    "442": {
+        "name": "spiritomb",
+        "evolution_chain": [
+            "spiritomb"
+        ]
+    },
+    "443": {
+        "name": "gible",
+        "evolution_chain": [
+            "gible",
+            "gabite",
+            "garchomp"
+        ]
+    },
+    "444": {
+        "name": "gabite",
+        "evolution_chain": [
+            "gible",
+            "gabite",
+            "garchomp"
+        ]
+    },
+    "445": {
+        "name": "garchomp",
+        "evolution_chain": [
+            "gible",
+            "gabite",
+            "garchomp"
+        ]
+    },
+    "446": {
+        "name": "munchlax",
+        "evolution_chain": [
+            "munchlax",
+            "snorlax"
+        ]
+    },
+    "447": {
+        "name": "riolu",
+        "evolution_chain": [
+            "riolu",
+            "lucario"
+        ]
+    },
+    "448": {
+        "name": "lucario",
+        "evolution_chain": [
+            "riolu",
+            "lucario"
+        ]
+    },
+    "449": {
+        "name": "hippopotas",
+        "evolution_chain": [
+            "hippopotas",
+            "hippowdon"
+        ]
+    },
+    "450": {
+        "name": "hippowdon",
+        "evolution_chain": [
+            "hippopotas",
+            "hippowdon"
+        ]
+    },
+    "451": {
+        "name": "skorupi",
+        "evolution_chain": [
+            "skorupi",
+            "drapion"
+        ]
+    },
+    "452": {
+        "name": "drapion",
+        "evolution_chain": [
+            "skorupi",
+            "drapion"
+        ]
+    },
+    "453": {
+        "name": "croagunk",
+        "evolution_chain": [
+            "croagunk",
+            "toxicroak"
+        ]
+    },
+    "454": {
+        "name": "toxicroak",
+        "evolution_chain": [
+            "croagunk",
+            "toxicroak"
+        ]
+    },
+    "455": {
+        "name": "carnivine",
+        "evolution_chain": [
+            "carnivine"
+        ]
+    },
+    "456": {
+        "name": "finneon",
+        "evolution_chain": [
+            "finneon",
+            "lumineon"
+        ]
+    },
+    "457": {
+        "name": "lumineon",
+        "evolution_chain": [
+            "finneon",
+            "lumineon"
+        ]
+    },
+    "458": {
+        "name": "mantyke",
+        "evolution_chain": [
+            "mantyke",
+            "mantine"
+        ]
+    },
+    "459": {
+        "name": "snover",
+        "evolution_chain": [
+            "snover",
+            "abomasnow"
+        ]
+    },
+    "460": {
+        "name": "abomasnow",
+        "evolution_chain": [
+            "snover",
+            "abomasnow"
+        ]
+    },
+    "461": {
+        "name": "weavile",
+        "evolution_chain": [
+            "sneasel",
+            "weavile",
+            "sneasler"
+        ]
+    },
+    "462": {
+        "name": "magnezone",
+        "evolution_chain": [
+            "magnemite",
+            "magneton",
+            "magnezone"
+        ]
+    },
+    "463": {
+        "name": "lickilicky",
+        "evolution_chain": [
+            "lickitung",
+            "lickilicky"
+        ]
+    },
+    "464": {
+        "name": "rhyperior",
+        "evolution_chain": [
+            "rhyhorn",
+            "rhydon",
+            "rhyperior"
+        ]
+    },
+    "465": {
+        "name": "tangrowth",
+        "evolution_chain": [
+            "tangela",
+            "tangrowth"
+        ]
+    },
+    "466": {
+        "name": "electivire",
+        "evolution_chain": [
+            "elekid",
+            "electabuzz",
+            "electivire"
+        ]
+    },
+    "467": {
+        "name": "magmortar",
+        "evolution_chain": [
+            "magby",
+            "magmar",
+            "magmortar"
+        ]
+    },
+    "468": {
+        "name": "togekiss",
+        "evolution_chain": [
+            "togepi",
+            "togetic",
+            "togekiss"
+        ]
+    },
+    "469": {
+        "name": "yanmega",
+        "evolution_chain": [
+            "yanma",
+            "yanmega"
+        ]
+    },
+    "470": {
+        "name": "leafeon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "471": {
+        "name": "glaceon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "472": {
+        "name": "gliscor",
+        "evolution_chain": [
+            "gligar",
+            "gliscor"
+        ]
+    },
+    "473": {
+        "name": "mamoswine",
+        "evolution_chain": [
+            "swinub",
+            "piloswine",
+            "mamoswine"
+        ]
+    },
+    "474": {
+        "name": "porygon-z",
+        "evolution_chain": [
+            "porygon",
+            "porygon2",
+            "porygon-z"
+        ]
+    },
+    "475": {
+        "name": "gallade",
+        "evolution_chain": [
+            "ralts",
+            "kirlia",
+            "gardevoir",
+            "gallade"
+        ]
+    },
+    "476": {
+        "name": "probopass",
+        "evolution_chain": [
+            "nosepass",
+            "probopass"
+        ]
+    },
+    "477": {
+        "name": "dusknoir",
+        "evolution_chain": [
+            "duskull",
+            "dusclops",
+            "dusknoir"
+        ]
+    },
+    "478": {
+        "name": "froslass",
+        "evolution_chain": [
+            "snorunt",
+            "glalie",
+            "froslass"
+        ]
+    },
+    "479": {
+        "name": "rotom",
+        "evolution_chain": [
+            "rotom"
+        ]
+    },
+    "480": {
+        "name": "uxie",
+        "evolution_chain": [
+            "uxie"
+        ]
+    },
+    "481": {
+        "name": "mesprit",
+        "evolution_chain": [
+            "mesprit"
+        ]
+    },
+    "482": {
+        "name": "azelf",
+        "evolution_chain": [
+            "azelf"
+        ]
+    },
+    "483": {
+        "name": "dialga",
+        "evolution_chain": [
+            "dialga"
+        ]
+    },
+    "484": {
+        "name": "palkia",
+        "evolution_chain": [
+            "palkia"
+        ]
+    },
+    "485": {
+        "name": "heatran",
+        "evolution_chain": [
+            "heatran"
+        ]
+    },
+    "486": {
+        "name": "regigigas",
+        "evolution_chain": [
+            "regigigas"
+        ]
+    },
+    "487": {
+        "name": "giratina",
+        "evolution_chain": [
+            "giratina"
+        ]
+    },
+    "488": {
+        "name": "cresselia",
+        "evolution_chain": [
+            "cresselia"
+        ]
+    },
+    "489": {
+        "name": "phione",
+        "evolution_chain": [
+            "phione",
+            "manaphy"
+        ]
+    },
+    "490": {
+        "name": "manaphy",
+        "evolution_chain": [
+            "phione",
+            "manaphy"
+        ]
+    },
+    "491": {
+        "name": "darkrai",
+        "evolution_chain": [
+            "darkrai"
+        ]
+    },
+    "492": {
+        "name": "shaymin",
+        "evolution_chain": [
+            "shaymin"
+        ]
+    },
+    "493": {
+        "name": "arceus",
+        "evolution_chain": [
+            "arceus"
+        ]
+    },
+    "494": {
+        "name": "victini",
+        "evolution_chain": [
+            "victini"
+        ]
+    },
+    "495": {
+        "name": "snivy",
+        "evolution_chain": [
+            "snivy",
+            "servine",
+            "serperior"
+        ]
+    },
+    "496": {
+        "name": "servine",
+        "evolution_chain": [
+            "snivy",
+            "servine",
+            "serperior"
+        ]
+    },
+    "497": {
+        "name": "serperior",
+        "evolution_chain": [
+            "snivy",
+            "servine",
+            "serperior"
+        ]
+    },
+    "498": {
+        "name": "tepig",
+        "evolution_chain": [
+            "tepig",
+            "pignite",
+            "emboar"
+        ]
+    },
+    "499": {
+        "name": "pignite",
+        "evolution_chain": [
+            "tepig",
+            "pignite",
+            "emboar"
+        ]
+    },
+    "500": {
+        "name": "emboar",
+        "evolution_chain": [
+            "tepig",
+            "pignite",
+            "emboar"
+        ]
+    },
+    "501": {
+        "name": "oshawott",
+        "evolution_chain": [
+            "oshawott",
+            "dewott",
+            "samurott"
+        ]
+    },
+    "502": {
+        "name": "dewott",
+        "evolution_chain": [
+            "oshawott",
+            "dewott",
+            "samurott"
+        ]
+    },
+    "503": {
+        "name": "samurott",
+        "evolution_chain": [
+            "oshawott",
+            "dewott",
+            "samurott"
+        ]
+    },
+    "504": {
+        "name": "patrat",
+        "evolution_chain": [
+            "patrat",
+            "watchog"
+        ]
+    },
+    "505": {
+        "name": "watchog",
+        "evolution_chain": [
+            "patrat",
+            "watchog"
+        ]
+    },
+    "506": {
+        "name": "lillipup",
+        "evolution_chain": [
+            "lillipup",
+            "herdier",
+            "stoutland"
+        ]
+    },
+    "507": {
+        "name": "herdier",
+        "evolution_chain": [
+            "lillipup",
+            "herdier",
+            "stoutland"
+        ]
+    },
+    "508": {
+        "name": "stoutland",
+        "evolution_chain": [
+            "lillipup",
+            "herdier",
+            "stoutland"
+        ]
+    },
+    "509": {
+        "name": "purrloin",
+        "evolution_chain": [
+            "purrloin",
+            "liepard"
+        ]
+    },
+    "510": {
+        "name": "liepard",
+        "evolution_chain": [
+            "purrloin",
+            "liepard"
+        ]
+    },
+    "511": {
+        "name": "pansage",
+        "evolution_chain": [
+            "pansage",
+            "simisage"
+        ]
+    },
+    "512": {
+        "name": "simisage",
+        "evolution_chain": [
+            "pansage",
+            "simisage"
+        ]
+    },
+    "513": {
+        "name": "pansear",
+        "evolution_chain": [
+            "pansear",
+            "simisear"
+        ]
+    },
+    "514": {
+        "name": "simisear",
+        "evolution_chain": [
+            "pansear",
+            "simisear"
+        ]
+    },
+    "515": {
+        "name": "panpour",
+        "evolution_chain": [
+            "panpour",
+            "simipour"
+        ]
+    },
+    "516": {
+        "name": "simipour",
+        "evolution_chain": [
+            "panpour",
+            "simipour"
+        ]
+    },
+    "517": {
+        "name": "munna",
+        "evolution_chain": [
+            "munna",
+            "musharna"
+        ]
+    },
+    "518": {
+        "name": "musharna",
+        "evolution_chain": [
+            "munna",
+            "musharna"
+        ]
+    },
+    "519": {
+        "name": "pidove",
+        "evolution_chain": [
+            "pidove",
+            "tranquill",
+            "unfezant"
+        ]
+    },
+    "520": {
+        "name": "tranquill",
+        "evolution_chain": [
+            "pidove",
+            "tranquill",
+            "unfezant"
+        ]
+    },
+    "521": {
+        "name": "unfezant",
+        "evolution_chain": [
+            "pidove",
+            "tranquill",
+            "unfezant"
+        ]
+    },
+    "522": {
+        "name": "blitzle",
+        "evolution_chain": [
+            "blitzle",
+            "zebstrika"
+        ]
+    },
+    "523": {
+        "name": "zebstrika",
+        "evolution_chain": [
+            "blitzle",
+            "zebstrika"
+        ]
+    },
+    "524": {
+        "name": "roggenrola",
+        "evolution_chain": [
+            "roggenrola",
+            "boldore",
+            "gigalith"
+        ]
+    },
+    "525": {
+        "name": "boldore",
+        "evolution_chain": [
+            "roggenrola",
+            "boldore",
+            "gigalith"
+        ]
+    },
+    "526": {
+        "name": "gigalith",
+        "evolution_chain": [
+            "roggenrola",
+            "boldore",
+            "gigalith"
+        ]
+    },
+    "527": {
+        "name": "woobat",
+        "evolution_chain": [
+            "woobat",
+            "swoobat"
+        ]
+    },
+    "528": {
+        "name": "swoobat",
+        "evolution_chain": [
+            "woobat",
+            "swoobat"
+        ]
+    },
+    "529": {
+        "name": "drilbur",
+        "evolution_chain": [
+            "drilbur",
+            "excadrill"
+        ]
+    },
+    "530": {
+        "name": "excadrill",
+        "evolution_chain": [
+            "drilbur",
+            "excadrill"
+        ]
+    },
+    "531": {
+        "name": "audino",
+        "evolution_chain": [
+            "audino"
+        ]
+    },
+    "532": {
+        "name": "timburr",
+        "evolution_chain": [
+            "timburr",
+            "gurdurr",
+            "conkeldurr"
+        ]
+    },
+    "533": {
+        "name": "gurdurr",
+        "evolution_chain": [
+            "timburr",
+            "gurdurr",
+            "conkeldurr"
+        ]
+    },
+    "534": {
+        "name": "conkeldurr",
+        "evolution_chain": [
+            "timburr",
+            "gurdurr",
+            "conkeldurr"
+        ]
+    },
+    "535": {
+        "name": "tympole",
+        "evolution_chain": [
+            "tympole",
+            "palpitoad",
+            "seismitoad"
+        ]
+    },
+    "536": {
+        "name": "palpitoad",
+        "evolution_chain": [
+            "tympole",
+            "palpitoad",
+            "seismitoad"
+        ]
+    },
+    "537": {
+        "name": "seismitoad",
+        "evolution_chain": [
+            "tympole",
+            "palpitoad",
+            "seismitoad"
+        ]
+    },
+    "538": {
+        "name": "throh",
+        "evolution_chain": [
+            "throh"
+        ]
+    },
+    "539": {
+        "name": "sawk",
+        "evolution_chain": [
+            "sawk"
+        ]
+    },
+    "540": {
+        "name": "sewaddle",
+        "evolution_chain": [
+            "sewaddle",
+            "swadloon",
+            "leavanny"
+        ]
+    },
+    "541": {
+        "name": "swadloon",
+        "evolution_chain": [
+            "sewaddle",
+            "swadloon",
+            "leavanny"
+        ]
+    },
+    "542": {
+        "name": "leavanny",
+        "evolution_chain": [
+            "sewaddle",
+            "swadloon",
+            "leavanny"
+        ]
+    },
+    "543": {
+        "name": "venipede",
+        "evolution_chain": [
+            "venipede",
+            "whirlipede",
+            "scolipede"
+        ]
+    },
+    "544": {
+        "name": "whirlipede",
+        "evolution_chain": [
+            "venipede",
+            "whirlipede",
+            "scolipede"
+        ]
+    },
+    "545": {
+        "name": "scolipede",
+        "evolution_chain": [
+            "venipede",
+            "whirlipede",
+            "scolipede"
+        ]
+    },
+    "546": {
+        "name": "cottonee",
+        "evolution_chain": [
+            "cottonee",
+            "whimsicott"
+        ]
+    },
+    "547": {
+        "name": "whimsicott",
+        "evolution_chain": [
+            "cottonee",
+            "whimsicott"
+        ]
+    },
+    "548": {
+        "name": "petilil",
+        "evolution_chain": [
+            "petilil",
+            "lilligant"
+        ]
+    },
+    "549": {
+        "name": "lilligant",
+        "evolution_chain": [
+            "petilil",
+            "lilligant"
+        ]
+    },
+    "550": {
+        "name": "basculin",
+        "evolution_chain": [
+            "basculin",
+            "basculegion"
+        ]
+    },
+    "551": {
+        "name": "sandile",
+        "evolution_chain": [
+            "sandile",
+            "krokorok",
+            "krookodile"
+        ]
+    },
+    "552": {
+        "name": "krokorok",
+        "evolution_chain": [
+            "sandile",
+            "krokorok",
+            "krookodile"
+        ]
+    },
+    "553": {
+        "name": "krookodile",
+        "evolution_chain": [
+            "sandile",
+            "krokorok",
+            "krookodile"
+        ]
+    },
+    "554": {
+        "name": "darumaka",
+        "evolution_chain": [
+            "darumaka",
+            "darmanitan"
+        ]
+    },
+    "555": {
+        "name": "darmanitan",
+        "evolution_chain": [
+            "darumaka",
+            "darmanitan"
+        ]
+    },
+    "556": {
+        "name": "maractus",
+        "evolution_chain": [
+            "maractus"
+        ]
+    },
+    "557": {
+        "name": "dwebble",
+        "evolution_chain": [
+            "dwebble",
+            "crustle"
+        ]
+    },
+    "558": {
+        "name": "crustle",
+        "evolution_chain": [
+            "dwebble",
+            "crustle"
+        ]
+    },
+    "559": {
+        "name": "scraggy",
+        "evolution_chain": [
+            "scraggy",
+            "scrafty"
+        ]
+    },
+    "560": {
+        "name": "scrafty",
+        "evolution_chain": [
+            "scraggy",
+            "scrafty"
+        ]
+    },
+    "561": {
+        "name": "sigilyph",
+        "evolution_chain": [
+            "sigilyph"
+        ]
+    },
+    "562": {
+        "name": "yamask",
+        "evolution_chain": [
+            "yamask",
+            "cofagrigus",
+            "runerigus"
+        ]
+    },
+    "563": {
+        "name": "cofagrigus",
+        "evolution_chain": [
+            "yamask",
+            "cofagrigus",
+            "runerigus"
+        ]
+    },
+    "564": {
+        "name": "tirtouga",
+        "evolution_chain": [
+            "tirtouga",
+            "carracosta"
+        ]
+    },
+    "565": {
+        "name": "carracosta",
+        "evolution_chain": [
+            "tirtouga",
+            "carracosta"
+        ]
+    },
+    "566": {
+        "name": "archen",
+        "evolution_chain": [
+            "archen",
+            "archeops"
+        ]
+    },
+    "567": {
+        "name": "archeops",
+        "evolution_chain": [
+            "archen",
+            "archeops"
+        ]
+    },
+    "568": {
+        "name": "trubbish",
+        "evolution_chain": [
+            "trubbish",
+            "garbodor"
+        ]
+    },
+    "569": {
+        "name": "garbodor",
+        "evolution_chain": [
+            "trubbish",
+            "garbodor"
+        ]
+    },
+    "570": {
+        "name": "zorua",
+        "evolution_chain": [
+            "zorua",
+            "zoroark"
+        ]
+    },
+    "571": {
+        "name": "zoroark",
+        "evolution_chain": [
+            "zorua",
+            "zoroark"
+        ]
+    },
+    "572": {
+        "name": "minccino",
+        "evolution_chain": [
+            "minccino",
+            "cinccino"
+        ]
+    },
+    "573": {
+        "name": "cinccino",
+        "evolution_chain": [
+            "minccino",
+            "cinccino"
+        ]
+    },
+    "574": {
+        "name": "gothita",
+        "evolution_chain": [
+            "gothita",
+            "gothorita",
+            "gothitelle"
+        ]
+    },
+    "575": {
+        "name": "gothorita",
+        "evolution_chain": [
+            "gothita",
+            "gothorita",
+            "gothitelle"
+        ]
+    },
+    "576": {
+        "name": "gothitelle",
+        "evolution_chain": [
+            "gothita",
+            "gothorita",
+            "gothitelle"
+        ]
+    },
+    "577": {
+        "name": "solosis",
+        "evolution_chain": [
+            "solosis",
+            "duosion",
+            "reuniclus"
+        ]
+    },
+    "578": {
+        "name": "duosion",
+        "evolution_chain": [
+            "solosis",
+            "duosion",
+            "reuniclus"
+        ]
+    },
+    "579": {
+        "name": "reuniclus",
+        "evolution_chain": [
+            "solosis",
+            "duosion",
+            "reuniclus"
+        ]
+    },
+    "580": {
+        "name": "ducklett",
+        "evolution_chain": [
+            "ducklett",
+            "swanna"
+        ]
+    },
+    "581": {
+        "name": "swanna",
+        "evolution_chain": [
+            "ducklett",
+            "swanna"
+        ]
+    },
+    "582": {
+        "name": "vanillite",
+        "evolution_chain": [
+            "vanillite",
+            "vanillish",
+            "vanilluxe"
+        ]
+    },
+    "583": {
+        "name": "vanillish",
+        "evolution_chain": [
+            "vanillite",
+            "vanillish",
+            "vanilluxe"
+        ]
+    },
+    "584": {
+        "name": "vanilluxe",
+        "evolution_chain": [
+            "vanillite",
+            "vanillish",
+            "vanilluxe"
+        ]
+    },
+    "585": {
+        "name": "deerling",
+        "evolution_chain": [
+            "deerling",
+            "sawsbuck"
+        ]
+    },
+    "586": {
+        "name": "sawsbuck",
+        "evolution_chain": [
+            "deerling",
+            "sawsbuck"
+        ]
+    },
+    "587": {
+        "name": "emolga",
+        "evolution_chain": [
+            "emolga"
+        ]
+    },
+    "588": {
+        "name": "karrablast",
+        "evolution_chain": [
+            "karrablast",
+            "escavalier"
+        ]
+    },
+    "589": {
+        "name": "escavalier",
+        "evolution_chain": [
+            "karrablast",
+            "escavalier"
+        ]
+    },
+    "590": {
+        "name": "foongus",
+        "evolution_chain": [
+            "foongus",
+            "amoonguss"
+        ]
+    },
+    "591": {
+        "name": "amoonguss",
+        "evolution_chain": [
+            "foongus",
+            "amoonguss"
+        ]
+    },
+    "592": {
+        "name": "frillish",
+        "evolution_chain": [
+            "frillish",
+            "jellicent"
+        ]
+    },
+    "593": {
+        "name": "jellicent",
+        "evolution_chain": [
+            "frillish",
+            "jellicent"
+        ]
+    },
+    "594": {
+        "name": "alomomola",
+        "evolution_chain": [
+            "alomomola"
+        ]
+    },
+    "595": {
+        "name": "joltik",
+        "evolution_chain": [
+            "joltik",
+            "galvantula"
+        ]
+    },
+    "596": {
+        "name": "galvantula",
+        "evolution_chain": [
+            "joltik",
+            "galvantula"
+        ]
+    },
+    "597": {
+        "name": "ferroseed",
+        "evolution_chain": [
+            "ferroseed",
+            "ferrothorn"
+        ]
+    },
+    "598": {
+        "name": "ferrothorn",
+        "evolution_chain": [
+            "ferroseed",
+            "ferrothorn"
+        ]
+    },
+    "599": {
+        "name": "klink",
+        "evolution_chain": [
+            "klink",
+            "klang",
+            "klinklang"
+        ]
+    },
+    "600": {
+        "name": "klang",
+        "evolution_chain": [
+            "klink",
+            "klang",
+            "klinklang"
+        ]
+    },
+    "601": {
+        "name": "klinklang",
+        "evolution_chain": [
+            "klink",
+            "klang",
+            "klinklang"
+        ]
+    },
+    "602": {
+        "name": "tynamo",
+        "evolution_chain": [
+            "tynamo",
+            "eelektrik",
+            "eelektross"
+        ]
+    },
+    "603": {
+        "name": "eelektrik",
+        "evolution_chain": [
+            "tynamo",
+            "eelektrik",
+            "eelektross"
+        ]
+    },
+    "604": {
+        "name": "eelektross",
+        "evolution_chain": [
+            "tynamo",
+            "eelektrik",
+            "eelektross"
+        ]
+    },
+    "605": {
+        "name": "elgyem",
+        "evolution_chain": [
+            "elgyem",
+            "beheeyem"
+        ]
+    },
+    "606": {
+        "name": "beheeyem",
+        "evolution_chain": [
+            "elgyem",
+            "beheeyem"
+        ]
+    },
+    "607": {
+        "name": "litwick",
+        "evolution_chain": [
+            "litwick",
+            "lampent",
+            "chandelure"
+        ]
+    },
+    "608": {
+        "name": "lampent",
+        "evolution_chain": [
+            "litwick",
+            "lampent",
+            "chandelure"
+        ]
+    },
+    "609": {
+        "name": "chandelure",
+        "evolution_chain": [
+            "litwick",
+            "lampent",
+            "chandelure"
+        ]
+    },
+    "610": {
+        "name": "axew",
+        "evolution_chain": [
+            "axew",
+            "fraxure",
+            "haxorus"
+        ]
+    },
+    "611": {
+        "name": "fraxure",
+        "evolution_chain": [
+            "axew",
+            "fraxure",
+            "haxorus"
+        ]
+    },
+    "612": {
+        "name": "haxorus",
+        "evolution_chain": [
+            "axew",
+            "fraxure",
+            "haxorus"
+        ]
+    },
+    "613": {
+        "name": "cubchoo",
+        "evolution_chain": [
+            "cubchoo",
+            "beartic"
+        ]
+    },
+    "614": {
+        "name": "beartic",
+        "evolution_chain": [
+            "cubchoo",
+            "beartic"
+        ]
+    },
+    "615": {
+        "name": "cryogonal",
+        "evolution_chain": [
+            "cryogonal"
+        ]
+    },
+    "616": {
+        "name": "shelmet",
+        "evolution_chain": [
+            "shelmet",
+            "accelgor"
+        ]
+    },
+    "617": {
+        "name": "accelgor",
+        "evolution_chain": [
+            "shelmet",
+            "accelgor"
+        ]
+    },
+    "618": {
+        "name": "stunfisk",
+        "evolution_chain": [
+            "stunfisk"
+        ]
+    },
+    "619": {
+        "name": "mienfoo",
+        "evolution_chain": [
+            "mienfoo",
+            "mienshao"
+        ]
+    },
+    "620": {
+        "name": "mienshao",
+        "evolution_chain": [
+            "mienfoo",
+            "mienshao"
+        ]
+    },
+    "621": {
+        "name": "druddigon",
+        "evolution_chain": [
+            "druddigon"
+        ]
+    },
+    "622": {
+        "name": "golett",
+        "evolution_chain": [
+            "golett",
+            "golurk"
+        ]
+    },
+    "623": {
+        "name": "golurk",
+        "evolution_chain": [
+            "golett",
+            "golurk"
+        ]
+    },
+    "624": {
+        "name": "pawniard",
+        "evolution_chain": [
+            "pawniard",
+            "bisharp",
+            "kingambit"
+        ]
+    },
+    "625": {
+        "name": "bisharp",
+        "evolution_chain": [
+            "pawniard",
+            "bisharp",
+            "kingambit"
+        ]
+    },
+    "626": {
+        "name": "bouffalant",
+        "evolution_chain": [
+            "bouffalant"
+        ]
+    },
+    "627": {
+        "name": "rufflet",
+        "evolution_chain": [
+            "rufflet",
+            "braviary"
+        ]
+    },
+    "628": {
+        "name": "braviary",
+        "evolution_chain": [
+            "rufflet",
+            "braviary"
+        ]
+    },
+    "629": {
+        "name": "vullaby",
+        "evolution_chain": [
+            "vullaby",
+            "mandibuzz"
+        ]
+    },
+    "630": {
+        "name": "mandibuzz",
+        "evolution_chain": [
+            "vullaby",
+            "mandibuzz"
+        ]
+    },
+    "631": {
+        "name": "heatmor",
+        "evolution_chain": [
+            "heatmor"
+        ]
+    },
+    "632": {
+        "name": "durant",
+        "evolution_chain": [
+            "durant"
+        ]
+    },
+    "633": {
+        "name": "deino",
+        "evolution_chain": [
+            "deino",
+            "zweilous",
+            "hydreigon"
+        ]
+    },
+    "634": {
+        "name": "zweilous",
+        "evolution_chain": [
+            "deino",
+            "zweilous",
+            "hydreigon"
+        ]
+    },
+    "635": {
+        "name": "hydreigon",
+        "evolution_chain": [
+            "deino",
+            "zweilous",
+            "hydreigon"
+        ]
+    },
+    "636": {
+        "name": "larvesta",
+        "evolution_chain": [
+            "larvesta",
+            "volcarona"
+        ]
+    },
+    "637": {
+        "name": "volcarona",
+        "evolution_chain": [
+            "larvesta",
+            "volcarona"
+        ]
+    },
+    "638": {
+        "name": "cobalion",
+        "evolution_chain": [
+            "cobalion"
+        ]
+    },
+    "639": {
+        "name": "terrakion",
+        "evolution_chain": [
+            "terrakion"
+        ]
+    },
+    "640": {
+        "name": "virizion",
+        "evolution_chain": [
+            "virizion"
+        ]
+    },
+    "641": {
+        "name": "tornadus",
+        "evolution_chain": [
+            "tornadus"
+        ]
+    },
+    "642": {
+        "name": "thundurus",
+        "evolution_chain": [
+            "thundurus"
+        ]
+    },
+    "643": {
+        "name": "reshiram",
+        "evolution_chain": [
+            "reshiram"
+        ]
+    },
+    "644": {
+        "name": "zekrom",
+        "evolution_chain": [
+            "zekrom"
+        ]
+    },
+    "645": {
+        "name": "landorus",
+        "evolution_chain": [
+            "landorus"
+        ]
+    },
+    "646": {
+        "name": "kyurem",
+        "evolution_chain": [
+            "kyurem"
+        ]
+    },
+    "647": {
+        "name": "keldeo",
+        "evolution_chain": [
+            "keldeo"
+        ]
+    },
+    "648": {
+        "name": "meloetta",
+        "evolution_chain": [
+            "meloetta"
+        ]
+    },
+    "649": {
+        "name": "genesect",
+        "evolution_chain": [
+            "genesect"
+        ]
+    },
+    "650": {
+        "name": "chespin",
+        "evolution_chain": [
+            "chespin",
+            "quilladin",
+            "chesnaught"
+        ]
+    },
+    "651": {
+        "name": "quilladin",
+        "evolution_chain": [
+            "chespin",
+            "quilladin",
+            "chesnaught"
+        ]
+    },
+    "652": {
+        "name": "chesnaught",
+        "evolution_chain": [
+            "chespin",
+            "quilladin",
+            "chesnaught"
+        ]
+    },
+    "653": {
+        "name": "fennekin",
+        "evolution_chain": [
+            "fennekin",
+            "braixen",
+            "delphox"
+        ]
+    },
+    "654": {
+        "name": "braixen",
+        "evolution_chain": [
+            "fennekin",
+            "braixen",
+            "delphox"
+        ]
+    },
+    "655": {
+        "name": "delphox",
+        "evolution_chain": [
+            "fennekin",
+            "braixen",
+            "delphox"
+        ]
+    },
+    "656": {
+        "name": "froakie",
+        "evolution_chain": [
+            "froakie",
+            "frogadier",
+            "greninja"
+        ]
+    },
+    "657": {
+        "name": "frogadier",
+        "evolution_chain": [
+            "froakie",
+            "frogadier",
+            "greninja"
+        ]
+    },
+    "658": {
+        "name": "greninja",
+        "evolution_chain": [
+            "froakie",
+            "frogadier",
+            "greninja"
+        ]
+    },
+    "659": {
+        "name": "bunnelby",
+        "evolution_chain": [
+            "bunnelby",
+            "diggersby"
+        ]
+    },
+    "660": {
+        "name": "diggersby",
+        "evolution_chain": [
+            "bunnelby",
+            "diggersby"
+        ]
+    },
+    "661": {
+        "name": "fletchling",
+        "evolution_chain": [
+            "fletchling",
+            "fletchinder",
+            "talonflame"
+        ]
+    },
+    "662": {
+        "name": "fletchinder",
+        "evolution_chain": [
+            "fletchling",
+            "fletchinder",
+            "talonflame"
+        ]
+    },
+    "663": {
+        "name": "talonflame",
+        "evolution_chain": [
+            "fletchling",
+            "fletchinder",
+            "talonflame"
+        ]
+    },
+    "664": {
+        "name": "scatterbug",
+        "evolution_chain": [
+            "scatterbug",
+            "spewpa",
+            "vivillon"
+        ]
+    },
+    "665": {
+        "name": "spewpa",
+        "evolution_chain": [
+            "scatterbug",
+            "spewpa",
+            "vivillon"
+        ]
+    },
+    "666": {
+        "name": "vivillon",
+        "evolution_chain": [
+            "scatterbug",
+            "spewpa",
+            "vivillon"
+        ]
+    },
+    "667": {
+        "name": "litleo",
+        "evolution_chain": [
+            "litleo",
+            "pyroar"
+        ]
+    },
+    "668": {
+        "name": "pyroar",
+        "evolution_chain": [
+            "litleo",
+            "pyroar"
+        ]
+    },
+    "669": {
+        "name": "flabebe",
+        "evolution_chain": [
+            "flabebe",
+            "floette",
+            "florges"
+        ]
+    },
+    "670": {
+        "name": "floette",
+        "evolution_chain": [
+            "flabebe",
+            "floette",
+            "florges"
+        ]
+    },
+    "671": {
+        "name": "florges",
+        "evolution_chain": [
+            "flabebe",
+            "floette",
+            "florges"
+        ]
+    },
+    "672": {
+        "name": "skiddo",
+        "evolution_chain": [
+            "skiddo",
+            "gogoat"
+        ]
+    },
+    "673": {
+        "name": "gogoat",
+        "evolution_chain": [
+            "skiddo",
+            "gogoat"
+        ]
+    },
+    "674": {
+        "name": "pancham",
+        "evolution_chain": [
+            "pancham",
+            "pangoro"
+        ]
+    },
+    "675": {
+        "name": "pangoro",
+        "evolution_chain": [
+            "pancham",
+            "pangoro"
+        ]
+    },
+    "676": {
+        "name": "furfrou",
+        "evolution_chain": [
+            "furfrou"
+        ]
+    },
+    "677": {
+        "name": "espurr",
+        "evolution_chain": [
+            "espurr",
+            "meowstic"
+        ]
+    },
+    "678": {
+        "name": "meowstic",
+        "evolution_chain": [
+            "espurr",
+            "meowstic"
+        ]
+    },
+    "679": {
+        "name": "honedge",
+        "evolution_chain": [
+            "honedge",
+            "doublade",
+            "aegislash"
+        ]
+    },
+    "680": {
+        "name": "doublade",
+        "evolution_chain": [
+            "honedge",
+            "doublade",
+            "aegislash"
+        ]
+    },
+    "681": {
+        "name": "aegislash",
+        "evolution_chain": [
+            "honedge",
+            "doublade",
+            "aegislash"
+        ]
+    },
+    "682": {
+        "name": "spritzee",
+        "evolution_chain": [
+            "spritzee",
+            "aromatisse"
+        ]
+    },
+    "683": {
+        "name": "aromatisse",
+        "evolution_chain": [
+            "spritzee",
+            "aromatisse"
+        ]
+    },
+    "684": {
+        "name": "swirlix",
+        "evolution_chain": [
+            "swirlix",
+            "slurpuff"
+        ]
+    },
+    "685": {
+        "name": "slurpuff",
+        "evolution_chain": [
+            "swirlix",
+            "slurpuff"
+        ]
+    },
+    "686": {
+        "name": "inkay",
+        "evolution_chain": [
+            "inkay",
+            "malamar"
+        ]
+    },
+    "687": {
+        "name": "malamar",
+        "evolution_chain": [
+            "inkay",
+            "malamar"
+        ]
+    },
+    "688": {
+        "name": "binacle",
+        "evolution_chain": [
+            "binacle",
+            "barbaracle"
+        ]
+    },
+    "689": {
+        "name": "barbaracle",
+        "evolution_chain": [
+            "binacle",
+            "barbaracle"
+        ]
+    },
+    "690": {
+        "name": "skrelp",
+        "evolution_chain": [
+            "skrelp",
+            "dragalge"
+        ]
+    },
+    "691": {
+        "name": "dragalge",
+        "evolution_chain": [
+            "skrelp",
+            "dragalge"
+        ]
+    },
+    "692": {
+        "name": "clauncher",
+        "evolution_chain": [
+            "clauncher",
+            "clawitzer"
+        ]
+    },
+    "693": {
+        "name": "clawitzer",
+        "evolution_chain": [
+            "clauncher",
+            "clawitzer"
+        ]
+    },
+    "694": {
+        "name": "helioptile",
+        "evolution_chain": [
+            "helioptile",
+            "heliolisk"
+        ]
+    },
+    "695": {
+        "name": "heliolisk",
+        "evolution_chain": [
+            "helioptile",
+            "heliolisk"
+        ]
+    },
+    "696": {
+        "name": "tyrunt",
+        "evolution_chain": [
+            "tyrunt",
+            "tyrantrum"
+        ]
+    },
+    "697": {
+        "name": "tyrantrum",
+        "evolution_chain": [
+            "tyrunt",
+            "tyrantrum"
+        ]
+    },
+    "698": {
+        "name": "amaura",
+        "evolution_chain": [
+            "amaura",
+            "aurorus"
+        ]
+    },
+    "699": {
+        "name": "aurorus",
+        "evolution_chain": [
+            "amaura",
+            "aurorus"
+        ]
+    },
+    "700": {
+        "name": "sylveon",
+        "evolution_chain": [
+            "eevee",
+            "vaporeon",
+            "jolteon",
+            "flareon",
+            "espeon",
+            "umbreon",
+            "leafeon",
+            "glaceon",
+            "sylveon"
+        ]
+    },
+    "701": {
+        "name": "hawlucha",
+        "evolution_chain": [
+            "hawlucha"
+        ]
+    },
+    "702": {
+        "name": "dedenne",
+        "evolution_chain": [
+            "dedenne"
+        ]
+    },
+    "703": {
+        "name": "carbink",
+        "evolution_chain": [
+            "carbink"
+        ]
+    },
+    "704": {
+        "name": "goomy",
+        "evolution_chain": [
+            "goomy",
+            "sliggoo",
+            "goodra"
+        ]
+    },
+    "705": {
+        "name": "sliggoo",
+        "evolution_chain": [
+            "goomy",
+            "sliggoo",
+            "goodra"
+        ]
+    },
+    "706": {
+        "name": "goodra",
+        "evolution_chain": [
+            "goomy",
+            "sliggoo",
+            "goodra"
+        ]
+    },
+    "707": {
+        "name": "klefki",
+        "evolution_chain": [
+            "klefki"
+        ]
+    },
+    "708": {
+        "name": "phantump",
+        "evolution_chain": [
+            "phantump",
+            "trevenant"
+        ]
+    },
+    "709": {
+        "name": "trevenant",
+        "evolution_chain": [
+            "phantump",
+            "trevenant"
+        ]
+    },
+    "710": {
+        "name": "pumpkaboo",
+        "evolution_chain": [
+            "pumpkaboo",
+            "gourgeist"
+        ]
+    },
+    "711": {
+        "name": "gourgeist",
+        "evolution_chain": [
+            "pumpkaboo",
+            "gourgeist"
+        ]
+    },
+    "712": {
+        "name": "bergmite",
+        "evolution_chain": [
+            "bergmite",
+            "avalugg"
+        ]
+    },
+    "713": {
+        "name": "avalugg",
+        "evolution_chain": [
+            "bergmite",
+            "avalugg"
+        ]
+    },
+    "714": {
+        "name": "noibat",
+        "evolution_chain": [
+            "noibat",
+            "noivern"
+        ]
+    },
+    "715": {
+        "name": "noivern",
+        "evolution_chain": [
+            "noibat",
+            "noivern"
+        ]
+    },
+    "716": {
+        "name": "xerneas",
+        "evolution_chain": [
+            "xerneas"
+        ]
+    },
+    "717": {
+        "name": "yveltal",
+        "evolution_chain": [
+            "yveltal"
+        ]
+    },
+    "718": {
+        "name": "zygarde",
+        "evolution_chain": [
+            "zygarde"
+        ]
+    },
+    "719": {
+        "name": "diancie",
+        "evolution_chain": [
+            "diancie"
+        ]
+    },
+    "720": {
+        "name": "hoopa",
+        "evolution_chain": [
+            "hoopa"
+        ]
+    },
+    "721": {
+        "name": "volcanion",
+        "evolution_chain": [
+            "volcanion"
+        ]
+    },
+    "722": {
+        "name": "rowlet",
+        "evolution_chain": [
+            "rowlet",
+            "dartrix",
+            "decidueye"
+        ]
+    },
+    "723": {
+        "name": "dartrix",
+        "evolution_chain": [
+            "rowlet",
+            "dartrix",
+            "decidueye"
+        ]
+    },
+    "724": {
+        "name": "decidueye",
+        "evolution_chain": [
+            "rowlet",
+            "dartrix",
+            "decidueye"
+        ]
+    },
+    "725": {
+        "name": "litten",
+        "evolution_chain": [
+            "litten",
+            "torracat",
+            "incineroar"
+        ]
+    },
+    "726": {
+        "name": "torracat",
+        "evolution_chain": [
+            "litten",
+            "torracat",
+            "incineroar"
+        ]
+    },
+    "727": {
+        "name": "incineroar",
+        "evolution_chain": [
+            "litten",
+            "torracat",
+            "incineroar"
+        ]
+    },
+    "728": {
+        "name": "popplio",
+        "evolution_chain": [
+            "popplio",
+            "brionne",
+            "primarina"
+        ]
+    },
+    "729": {
+        "name": "brionne",
+        "evolution_chain": [
+            "popplio",
+            "brionne",
+            "primarina"
+        ]
+    },
+    "730": {
+        "name": "primarina",
+        "evolution_chain": [
+            "popplio",
+            "brionne",
+            "primarina"
+        ]
+    },
+    "731": {
+        "name": "pikipek",
+        "evolution_chain": [
+            "pikipek",
+            "trumbeak",
+            "toucannon"
+        ]
+    },
+    "732": {
+        "name": "trumbeak",
+        "evolution_chain": [
+            "pikipek",
+            "trumbeak",
+            "toucannon"
+        ]
+    },
+    "733": {
+        "name": "toucannon",
+        "evolution_chain": [
+            "pikipek",
+            "trumbeak",
+            "toucannon"
+        ]
+    },
+    "734": {
+        "name": "yungoos",
+        "evolution_chain": [
+            "yungoos",
+            "gumshoos"
+        ]
+    },
+    "735": {
+        "name": "gumshoos",
+        "evolution_chain": [
+            "yungoos",
+            "gumshoos"
+        ]
+    },
+    "736": {
+        "name": "grubbin",
+        "evolution_chain": [
+            "grubbin",
+            "charjabug",
+            "vikavolt"
+        ]
+    },
+    "737": {
+        "name": "charjabug",
+        "evolution_chain": [
+            "grubbin",
+            "charjabug",
+            "vikavolt"
+        ]
+    },
+    "738": {
+        "name": "vikavolt",
+        "evolution_chain": [
+            "grubbin",
+            "charjabug",
+            "vikavolt"
+        ]
+    },
+    "739": {
+        "name": "crabrawler",
+        "evolution_chain": [
+            "crabrawler",
+            "crabominable"
+        ]
+    },
+    "740": {
+        "name": "crabominable",
+        "evolution_chain": [
+            "crabrawler",
+            "crabominable"
+        ]
+    },
+    "741": {
+        "name": "oricorio",
+        "evolution_chain": [
+            "oricorio"
+        ]
+    },
+    "742": {
+        "name": "cutiefly",
+        "evolution_chain": [
+            "cutiefly",
+            "ribombee"
+        ]
+    },
+    "743": {
+        "name": "ribombee",
+        "evolution_chain": [
+            "cutiefly",
+            "ribombee"
+        ]
+    },
+    "744": {
+        "name": "rockruff",
+        "evolution_chain": [
+            "rockruff",
+            "lycanroc"
+        ]
+    },
+    "745": {
+        "name": "lycanroc",
+        "evolution_chain": [
+            "rockruff",
+            "lycanroc"
+        ]
+    },
+    "746": {
+        "name": "wishiwashi",
+        "evolution_chain": [
+            "wishiwashi"
+        ]
+    },
+    "747": {
+        "name": "mareanie",
+        "evolution_chain": [
+            "mareanie",
+            "toxapex"
+        ]
+    },
+    "748": {
+        "name": "toxapex",
+        "evolution_chain": [
+            "mareanie",
+            "toxapex"
+        ]
+    },
+    "749": {
+        "name": "mudbray",
+        "evolution_chain": [
+            "mudbray",
+            "mudsdale"
+        ]
+    },
+    "750": {
+        "name": "mudsdale",
+        "evolution_chain": [
+            "mudbray",
+            "mudsdale"
+        ]
+    },
+    "751": {
+        "name": "dewpider",
+        "evolution_chain": [
+            "dewpider",
+            "araquanid"
+        ]
+    },
+    "752": {
+        "name": "araquanid",
+        "evolution_chain": [
+            "dewpider",
+            "araquanid"
+        ]
+    },
+    "753": {
+        "name": "fomantis",
+        "evolution_chain": [
+            "fomantis",
+            "lurantis"
+        ]
+    },
+    "754": {
+        "name": "lurantis",
+        "evolution_chain": [
+            "fomantis",
+            "lurantis"
+        ]
+    },
+    "755": {
+        "name": "morelull",
+        "evolution_chain": [
+            "morelull",
+            "shiinotic"
+        ]
+    },
+    "756": {
+        "name": "shiinotic",
+        "evolution_chain": [
+            "morelull",
+            "shiinotic"
+        ]
+    },
+    "757": {
+        "name": "salandit",
+        "evolution_chain": [
+            "salandit",
+            "salazzle"
+        ]
+    },
+    "758": {
+        "name": "salazzle",
+        "evolution_chain": [
+            "salandit",
+            "salazzle"
+        ]
+    },
+    "759": {
+        "name": "stufful",
+        "evolution_chain": [
+            "stufful",
+            "bewear"
+        ]
+    },
+    "760": {
+        "name": "bewear",
+        "evolution_chain": [
+            "stufful",
+            "bewear"
+        ]
+    },
+    "761": {
+        "name": "bounsweet",
+        "evolution_chain": [
+            "bounsweet",
+            "steenee",
+            "tsareena"
+        ]
+    },
+    "762": {
+        "name": "steenee",
+        "evolution_chain": [
+            "bounsweet",
+            "steenee",
+            "tsareena"
+        ]
+    },
+    "763": {
+        "name": "tsareena",
+        "evolution_chain": [
+            "bounsweet",
+            "steenee",
+            "tsareena"
+        ]
+    },
+    "764": {
+        "name": "comfey",
+        "evolution_chain": [
+            "comfey"
+        ]
+    },
+    "765": {
+        "name": "oranguru",
+        "evolution_chain": [
+            "oranguru"
+        ]
+    },
+    "766": {
+        "name": "passimian",
+        "evolution_chain": [
+            "passimian"
+        ]
+    },
+    "767": {
+        "name": "wimpod",
+        "evolution_chain": [
+            "wimpod",
+            "golisopod"
+        ]
+    },
+    "768": {
+        "name": "golisopod",
+        "evolution_chain": [
+            "wimpod",
+            "golisopod"
+        ]
+    },
+    "769": {
+        "name": "sandygast",
+        "evolution_chain": [
+            "sandygast",
+            "palossand"
+        ]
+    },
+    "770": {
+        "name": "palossand",
+        "evolution_chain": [
+            "sandygast",
+            "palossand"
+        ]
+    },
+    "771": {
+        "name": "pyukumuku",
+        "evolution_chain": [
+            "pyukumuku"
+        ]
+    },
+    "772": {
+        "name": "type-null",
+        "evolution_chain": [
+            "type-null",
+            "silvally"
+        ]
+    },
+    "773": {
+        "name": "silvally",
+        "evolution_chain": [
+            "type-null",
+            "silvally"
+        ]
+    },
+    "774": {
+        "name": "minior",
+        "evolution_chain": [
+            "minior"
+        ]
+    },
+    "775": {
+        "name": "komala",
+        "evolution_chain": [
+            "komala"
+        ]
+    },
+    "776": {
+        "name": "turtonator",
+        "evolution_chain": [
+            "turtonator"
+        ]
+    },
+    "777": {
+        "name": "togedemaru",
+        "evolution_chain": [
+            "togedemaru"
+        ]
+    },
+    "778": {
+        "name": "mimikyu",
+        "evolution_chain": [
+            "mimikyu"
+        ]
+    },
+    "779": {
+        "name": "bruxish",
+        "evolution_chain": [
+            "bruxish"
+        ]
+    },
+    "780": {
+        "name": "drampa",
+        "evolution_chain": [
+            "drampa"
+        ]
+    },
+    "781": {
+        "name": "dhelmise",
+        "evolution_chain": [
+            "dhelmise"
+        ]
+    },
+    "782": {
+        "name": "jangmo-o",
+        "evolution_chain": [
+            "jangmo-o",
+            "hakamo-o",
+            "kommo-o"
+        ]
+    },
+    "783": {
+        "name": "hakamo-o",
+        "evolution_chain": [
+            "jangmo-o",
+            "hakamo-o",
+            "kommo-o"
+        ]
+    },
+    "784": {
+        "name": "kommo-o",
+        "evolution_chain": [
+            "jangmo-o",
+            "hakamo-o",
+            "kommo-o"
+        ]
+    },
+    "785": {
+        "name": "tapu-koko",
+        "evolution_chain": [
+            "tapu-koko"
+        ]
+    },
+    "786": {
+        "name": "tapu-lele",
+        "evolution_chain": [
+            "tapu-lele"
+        ]
+    },
+    "787": {
+        "name": "tapu-bulu",
+        "evolution_chain": [
+            "tapu-bulu"
+        ]
+    },
+    "788": {
+        "name": "tapu-fini",
+        "evolution_chain": [
+            "tapu-fini"
+        ]
+    },
+    "789": {
+        "name": "cosmog",
+        "evolution_chain": [
+            "cosmog",
+            "cosmoem",
+            "solgaleo",
+            "lunala"
+        ]
+    },
+    "790": {
+        "name": "cosmoem",
+        "evolution_chain": [
+            "cosmog",
+            "cosmoem",
+            "solgaleo",
+            "lunala"
+        ]
+    },
+    "791": {
+        "name": "solgaleo",
+        "evolution_chain": [
+            "cosmog",
+            "cosmoem",
+            "solgaleo",
+            "lunala"
+        ]
+    },
+    "792": {
+        "name": "lunala",
+        "evolution_chain": [
+            "cosmog",
+            "cosmoem",
+            "solgaleo",
+            "lunala"
+        ]
+    },
+    "793": {
+        "name": "nihilego",
+        "evolution_chain": [
+            "nihilego"
+        ]
+    },
+    "794": {
+        "name": "buzzwole",
+        "evolution_chain": [
+            "buzzwole"
+        ]
+    },
+    "795": {
+        "name": "pheromosa",
+        "evolution_chain": [
+            "pheromosa"
+        ]
+    },
+    "796": {
+        "name": "xurkitree",
+        "evolution_chain": [
+            "xurkitree"
+        ]
+    },
+    "797": {
+        "name": "celesteela",
+        "evolution_chain": [
+            "celesteela"
+        ]
+    },
+    "798": {
+        "name": "kartana",
+        "evolution_chain": [
+            "kartana"
+        ]
+    },
+    "799": {
+        "name": "guzzlord",
+        "evolution_chain": [
+            "guzzlord"
+        ]
+    },
+    "800": {
+        "name": "necrozma",
+        "evolution_chain": [
+            "necrozma"
+        ]
+    },
+    "801": {
+        "name": "magearna",
+        "evolution_chain": [
+            "magearna"
+        ]
+    },
+    "802": {
+        "name": "marshadow",
+        "evolution_chain": [
+            "marshadow"
+        ]
+    },
+    "803": {
+        "name": "poipole",
+        "evolution_chain": [
+            "poipole",
+            "naganadel"
+        ]
+    },
+    "804": {
+        "name": "naganadel",
+        "evolution_chain": [
+            "poipole",
+            "naganadel"
+        ]
+    },
+    "805": {
+        "name": "stakataka",
+        "evolution_chain": [
+            "stakataka"
+        ]
+    },
+    "806": {
+        "name": "blacephalon",
+        "evolution_chain": [
+            "blacephalon"
+        ]
+    },
+    "807": {
+        "name": "zeraora",
+        "evolution_chain": [
+            "zeraora"
+        ]
+    },
+    "808": {
+        "name": "meltan",
+        "evolution_chain": [
+            "meltan"
+        ]
+    },
+    "809": {
+        "name": "melmetal",
+        "evolution_chain": [
+            "melmetal"
+        ]
+    },
+    "810": {
+        "name": "grookey",
+        "evolution_chain": [
+            "grookey",
+            "thwackey",
+            "rillaboom"
+        ]
+    },
+    "811": {
+        "name": "thwackey",
+        "evolution_chain": [
+            "grookey",
+            "thwackey",
+            "rillaboom"
+        ]
+    },
+    "812": {
+        "name": "rillaboom",
+        "evolution_chain": [
+            "grookey",
+            "thwackey",
+            "rillaboom"
+        ]
+    },
+    "813": {
+        "name": "scorbunny",
+        "evolution_chain": [
+            "scorbunny",
+            "raboot",
+            "cinderace"
+        ]
+    },
+    "814": {
+        "name": "raboot",
+        "evolution_chain": [
+            "scorbunny",
+            "raboot",
+            "cinderace"
+        ]
+    },
+    "815": {
+        "name": "cinderace",
+        "evolution_chain": [
+            "scorbunny",
+            "raboot",
+            "cinderace"
+        ]
+    },
+    "816": {
+        "name": "sobble",
+        "evolution_chain": [
+            "sobble",
+            "drizzile",
+            "inteleon"
+        ]
+    },
+    "817": {
+        "name": "drizzile",
+        "evolution_chain": [
+            "sobble",
+            "drizzile",
+            "inteleon"
+        ]
+    },
+    "818": {
+        "name": "inteleon",
+        "evolution_chain": [
+            "sobble",
+            "drizzile",
+            "inteleon"
+        ]
+    },
+    "819": {
+        "name": "skwovet",
+        "evolution_chain": [
+            "skwovet",
+            "greedent"
+        ]
+    },
+    "820": {
+        "name": "greedent",
+        "evolution_chain": [
+            "skwovet",
+            "greedent"
+        ]
+    },
+    "821": {
+        "name": "rookidee",
+        "evolution_chain": [
+            "rookidee",
+            "corvisquire",
+            "corviknight"
+        ]
+    },
+    "822": {
+        "name": "corvisquire",
+        "evolution_chain": [
+            "rookidee",
+            "corvisquire",
+            "corviknight"
+        ]
+    },
+    "823": {
+        "name": "corviknight",
+        "evolution_chain": [
+            "rookidee",
+            "corvisquire",
+            "corviknight"
+        ]
+    },
+    "824": {
+        "name": "blipbug",
+        "evolution_chain": [
+            "blipbug",
+            "dottler",
+            "orbeetle"
+        ]
+    },
+    "825": {
+        "name": "dottler",
+        "evolution_chain": [
+            "blipbug",
+            "dottler",
+            "orbeetle"
+        ]
+    },
+    "826": {
+        "name": "orbeetle",
+        "evolution_chain": [
+            "blipbug",
+            "dottler",
+            "orbeetle"
+        ]
+    },
+    "827": {
+        "name": "nickit",
+        "evolution_chain": [
+            "nickit",
+            "thievul"
+        ]
+    },
+    "828": {
+        "name": "thievul",
+        "evolution_chain": [
+            "nickit",
+            "thievul"
+        ]
+    },
+    "829": {
+        "name": "gossifleur",
+        "evolution_chain": [
+            "gossifleur",
+            "eldegoss"
+        ]
+    },
+    "830": {
+        "name": "eldegoss",
+        "evolution_chain": [
+            "gossifleur",
+            "eldegoss"
+        ]
+    },
+    "831": {
+        "name": "wooloo",
+        "evolution_chain": [
+            "wooloo",
+            "dubwool"
+        ]
+    },
+    "832": {
+        "name": "dubwool",
+        "evolution_chain": [
+            "wooloo",
+            "dubwool"
+        ]
+    },
+    "833": {
+        "name": "chewtle",
+        "evolution_chain": [
+            "chewtle",
+            "drednaw"
+        ]
+    },
+    "834": {
+        "name": "drednaw",
+        "evolution_chain": [
+            "chewtle",
+            "drednaw"
+        ]
+    },
+    "835": {
+        "name": "yamper",
+        "evolution_chain": [
+            "yamper",
+            "boltund"
+        ]
+    },
+    "836": {
+        "name": "boltund",
+        "evolution_chain": [
+            "yamper",
+            "boltund"
+        ]
+    },
+    "837": {
+        "name": "rolycoly",
+        "evolution_chain": [
+            "rolycoly",
+            "carkol",
+            "coalossal"
+        ]
+    },
+    "838": {
+        "name": "carkol",
+        "evolution_chain": [
+            "rolycoly",
+            "carkol",
+            "coalossal"
+        ]
+    },
+    "839": {
+        "name": "coalossal",
+        "evolution_chain": [
+            "rolycoly",
+            "carkol",
+            "coalossal"
+        ]
+    },
+    "840": {
+        "name": "applin",
+        "evolution_chain": [
+            "applin",
+            "flapple",
+            "appletun",
+            "dipplin",
+            "hydrapple"
+        ]
+    },
+    "841": {
+        "name": "flapple",
+        "evolution_chain": [
+            "applin",
+            "flapple",
+            "appletun",
+            "dipplin",
+            "hydrapple"
+        ]
+    },
+    "842": {
+        "name": "appletun",
+        "evolution_chain": [
+            "applin",
+            "flapple",
+            "appletun",
+            "dipplin",
+            "hydrapple"
+        ]
+    },
+    "843": {
+        "name": "silicobra",
+        "evolution_chain": [
+            "silicobra",
+            "sandaconda"
+        ]
+    },
+    "844": {
+        "name": "sandaconda",
+        "evolution_chain": [
+            "silicobra",
+            "sandaconda"
+        ]
+    },
+    "845": {
+        "name": "cramorant",
+        "evolution_chain": [
+            "cramorant"
+        ]
+    },
+    "846": {
+        "name": "arrokuda",
+        "evolution_chain": [
+            "arrokuda",
+            "barraskewda"
+        ]
+    },
+    "847": {
+        "name": "barraskewda",
+        "evolution_chain": [
+            "arrokuda",
+            "barraskewda"
+        ]
+    },
+    "848": {
+        "name": "toxel",
+        "evolution_chain": [
+            "toxel",
+            "toxtricity"
+        ]
+    },
+    "849": {
+        "name": "toxtricity",
+        "evolution_chain": [
+            "toxel",
+            "toxtricity"
+        ]
+    },
+    "850": {
+        "name": "sizzlipede",
+        "evolution_chain": [
+            "sizzlipede",
+            "centiskorch"
+        ]
+    },
+    "851": {
+        "name": "centiskorch",
+        "evolution_chain": [
+            "sizzlipede",
+            "centiskorch"
+        ]
+    },
+    "852": {
+        "name": "clobbopus",
+        "evolution_chain": [
+            "clobbopus",
+            "grapploct"
+        ]
+    },
+    "853": {
+        "name": "grapploct",
+        "evolution_chain": [
+            "clobbopus",
+            "grapploct"
+        ]
+    },
+    "854": {
+        "name": "sinistea",
+        "evolution_chain": [
+            "sinistea",
+            "polteageist"
+        ]
+    },
+    "855": {
+        "name": "polteageist",
+        "evolution_chain": [
+            "sinistea",
+            "polteageist"
+        ]
+    },
+    "856": {
+        "name": "hatenna",
+        "evolution_chain": [
+            "hatenna",
+            "hattrem",
+            "hatterene"
+        ]
+    },
+    "857": {
+        "name": "hattrem",
+        "evolution_chain": [
+            "hatenna",
+            "hattrem",
+            "hatterene"
+        ]
+    },
+    "858": {
+        "name": "hatterene",
+        "evolution_chain": [
+            "hatenna",
+            "hattrem",
+            "hatterene"
+        ]
+    },
+    "859": {
+        "name": "impidimp",
+        "evolution_chain": [
+            "impidimp",
+            "morgrem",
+            "grimmsnarl"
+        ]
+    },
+    "860": {
+        "name": "morgrem",
+        "evolution_chain": [
+            "impidimp",
+            "morgrem",
+            "grimmsnarl"
+        ]
+    },
+    "861": {
+        "name": "grimmsnarl",
+        "evolution_chain": [
+            "impidimp",
+            "morgrem",
+            "grimmsnarl"
+        ]
+    },
+    "862": {
+        "name": "obstagoon",
+        "evolution_chain": [
+            "zigzagoon",
+            "linoone",
+            "obstagoon"
+        ]
+    },
+    "863": {
+        "name": "perrserker",
+        "evolution_chain": [
+            "meowth",
+            "persian",
+            "perrserker"
+        ]
+    },
+    "864": {
+        "name": "cursola",
+        "evolution_chain": [
+            "corsola",
+            "cursola"
+        ]
+    },
+    "865": {
+        "name": "sirfetchd",
+        "evolution_chain": [
+            "farfetchd",
+            "sirfetchd"
+        ]
+    },
+    "866": {
+        "name": "mr-rime",
+        "evolution_chain": [
+            "mime-jr",
+            "mr-mime",
+            "mr-rime"
+        ]
+    },
+    "867": {
+        "name": "runerigus",
+        "evolution_chain": [
+            "yamask",
+            "cofagrigus",
+            "runerigus"
+        ]
+    },
+    "868": {
+        "name": "milcery",
+        "evolution_chain": [
+            "milcery",
+            "alcremie"
+        ]
+    },
+    "869": {
+        "name": "alcremie",
+        "evolution_chain": [
+            "milcery",
+            "alcremie"
+        ]
+    },
+    "870": {
+        "name": "falinks",
+        "evolution_chain": [
+            "falinks"
+        ]
+    },
+    "871": {
+        "name": "pincurchin",
+        "evolution_chain": [
+            "pincurchin"
+        ]
+    },
+    "872": {
+        "name": "snom",
+        "evolution_chain": [
+            "snom",
+            "frosmoth"
+        ]
+    },
+    "873": {
+        "name": "frosmoth",
+        "evolution_chain": [
+            "snom",
+            "frosmoth"
+        ]
+    },
+    "874": {
+        "name": "stonjourner",
+        "evolution_chain": [
+            "stonjourner"
+        ]
+    },
+    "875": {
+        "name": "eiscue",
+        "evolution_chain": [
+            "eiscue"
+        ]
+    },
+    "876": {
+        "name": "indeedee",
+        "evolution_chain": [
+            "indeedee"
+        ]
+    },
+    "877": {
+        "name": "morpeko",
+        "evolution_chain": [
+            "morpeko"
+        ]
+    },
+    "878": {
+        "name": "cufant",
+        "evolution_chain": [
+            "cufant",
+            "copperajah"
+        ]
+    },
+    "879": {
+        "name": "copperajah",
+        "evolution_chain": [
+            "cufant",
+            "copperajah"
+        ]
+    },
+    "880": {
+        "name": "dracozolt",
+        "evolution_chain": [
+            "dracozolt"
+        ]
+    },
+    "881": {
+        "name": "arctozolt",
+        "evolution_chain": [
+            "arctozolt"
+        ]
+    },
+    "882": {
+        "name": "dracovish",
+        "evolution_chain": [
+            "dracovish"
+        ]
+    },
+    "883": {
+        "name": "arctovish",
+        "evolution_chain": [
+            "arctovish"
+        ]
+    },
+    "884": {
+        "name": "duraludon",
+        "evolution_chain": [
+            "duraludon",
+            "archaludon"
+        ]
+    },
+    "885": {
+        "name": "dreepy",
+        "evolution_chain": [
+            "dreepy",
+            "drakloak",
+            "dragapult"
+        ]
+    },
+    "886": {
+        "name": "drakloak",
+        "evolution_chain": [
+            "dreepy",
+            "drakloak",
+            "dragapult"
+        ]
+    },
+    "887": {
+        "name": "dragapult",
+        "evolution_chain": [
+            "dreepy",
+            "drakloak",
+            "dragapult"
+        ]
+    },
+    "888": {
+        "name": "zacian",
+        "evolution_chain": [
+            "zacian"
+        ]
+    },
+    "889": {
+        "name": "zamazenta",
+        "evolution_chain": [
+            "zamazenta"
+        ]
+    },
+    "890": {
+        "name": "eternatus",
+        "evolution_chain": [
+            "eternatus"
+        ]
+    },
+    "891": {
+        "name": "kubfu",
+        "evolution_chain": [
+            "kubfu",
+            "urshifu"
+        ]
+    },
+    "892": {
+        "name": "urshifu",
+        "evolution_chain": [
+            "kubfu",
+            "urshifu"
+        ]
+    },
+    "893": {
+        "name": "zarude",
+        "evolution_chain": [
+            "zarude"
+        ]
+    },
+    "894": {
+        "name": "regieleki",
+        "evolution_chain": [
+            "regieleki"
+        ]
+    },
+    "895": {
+        "name": "regidrago",
+        "evolution_chain": [
+            "regidrago"
+        ]
+    },
+    "896": {
+        "name": "glastrier",
+        "evolution_chain": [
+            "glastrier"
+        ]
+    },
+    "897": {
+        "name": "spectrier",
+        "evolution_chain": [
+            "spectrier"
+        ]
+    },
+    "898": {
+        "name": "calyrex",
+        "evolution_chain": [
+            "calyrex"
+        ]
+    },
+    "899": {
+        "name": "wyrdeer",
+        "evolution_chain": [
+            "stantler",
+            "wyrdeer"
+        ]
+    },
+    "900": {
+        "name": "kleavor",
+        "evolution_chain": [
+            "scyther",
+            "scizor",
+            "kleavor"
+        ]
+    },
+    "901": {
+        "name": "ursaluna",
+        "evolution_chain": [
+            "teddiursa",
+            "ursaring",
+            "ursaluna"
+        ]
+    },
+    "902": {
+        "name": "basculegion",
+        "evolution_chain": [
+            "basculin",
+            "basculegion"
+        ]
+    },
+    "903": {
+        "name": "sneasler",
+        "evolution_chain": [
+            "sneasel",
+            "weavile",
+            "sneasler"
+        ]
+    },
+    "904": {
+        "name": "overqwil",
+        "evolution_chain": [
+            "qwilfish",
+            "overqwil"
+        ]
+    },
+    "905": {
+        "name": "enamorus",
+        "evolution_chain": [
+            "enamorus"
+        ]
+    },
+    "906": {
+        "name": "sprigatito",
+        "evolution_chain": [
+            "sprigatito",
+            "floragato",
+            "meowscarada"
+        ]
+    },
+    "907": {
+        "name": "floragato",
+        "evolution_chain": [
+            "sprigatito",
+            "floragato",
+            "meowscarada"
+        ]
+    },
+    "908": {
+        "name": "meowscarada",
+        "evolution_chain": [
+            "sprigatito",
+            "floragato",
+            "meowscarada"
+        ]
+    },
+    "909": {
+        "name": "fuecoco",
+        "evolution_chain": [
+            "fuecoco",
+            "crocalor",
+            "skeledirge"
+        ]
+    },
+    "910": {
+        "name": "crocalor",
+        "evolution_chain": [
+            "fuecoco",
+            "crocalor",
+            "skeledirge"
+        ]
+    },
+    "911": {
+        "name": "skeledirge",
+        "evolution_chain": [
+            "fuecoco",
+            "crocalor",
+            "skeledirge"
+        ]
+    },
+    "912": {
+        "name": "quaxly",
+        "evolution_chain": [
+            "quaxly",
+            "quaxwell",
+            "quaquaval"
+        ]
+    },
+    "913": {
+        "name": "quaxwell",
+        "evolution_chain": [
+            "quaxly",
+            "quaxwell",
+            "quaquaval"
+        ]
+    },
+    "914": {
+        "name": "quaquaval",
+        "evolution_chain": [
+            "quaxly",
+            "quaxwell",
+            "quaquaval"
+        ]
+    },
+    "915": {
+        "name": "lechonk",
+        "evolution_chain": [
+            "lechonk",
+            "oinkologne"
+        ]
+    },
+    "916": {
+        "name": "oinkologne",
+        "evolution_chain": [
+            "lechonk",
+            "oinkologne"
+        ]
+    },
+    "917": {
+        "name": "tarountula",
+        "evolution_chain": [
+            "tarountula",
+            "spidops"
+        ]
+    },
+    "918": {
+        "name": "spidops",
+        "evolution_chain": [
+            "tarountula",
+            "spidops"
+        ]
+    },
+    "919": {
+        "name": "nymble",
+        "evolution_chain": [
+            "nymble",
+            "lokix"
+        ]
+    },
+    "920": {
+        "name": "lokix",
+        "evolution_chain": [
+            "nymble",
+            "lokix"
+        ]
+    },
+    "921": {
+        "name": "pawmi",
+        "evolution_chain": [
+            "pawmi",
+            "pawmo",
+            "pawmot"
+        ]
+    },
+    "922": {
+        "name": "pawmo",
+        "evolution_chain": [
+            "pawmi",
+            "pawmo",
+            "pawmot"
+        ]
+    },
+    "923": {
+        "name": "pawmot",
+        "evolution_chain": [
+            "pawmi",
+            "pawmo",
+            "pawmot"
+        ]
+    },
+    "924": {
+        "name": "tandemaus",
+        "evolution_chain": [
+            "tandemaus",
+            "maushold"
+        ]
+    },
+    "925": {
+        "name": "maushold",
+        "evolution_chain": [
+            "tandemaus",
+            "maushold"
+        ]
+    },
+    "926": {
+        "name": "fidough",
+        "evolution_chain": [
+            "fidough",
+            "dachsbun"
+        ]
+    },
+    "927": {
+        "name": "dachsbun",
+        "evolution_chain": [
+            "fidough",
+            "dachsbun"
+        ]
+    },
+    "928": {
+        "name": "smoliv",
+        "evolution_chain": [
+            "smoliv",
+            "dolliv",
+            "arboliva"
+        ]
+    },
+    "929": {
+        "name": "dolliv",
+        "evolution_chain": [
+            "smoliv",
+            "dolliv",
+            "arboliva"
+        ]
+    },
+    "930": {
+        "name": "arboliva",
+        "evolution_chain": [
+            "smoliv",
+            "dolliv",
+            "arboliva"
+        ]
+    },
+    "931": {
+        "name": "squawkabilly",
+        "evolution_chain": [
+            "squawkabilly"
+        ]
+    },
+    "932": {
+        "name": "nacli",
+        "evolution_chain": [
+            "nacli",
+            "naclstack",
+            "garganacl"
+        ]
+    },
+    "933": {
+        "name": "naclstack",
+        "evolution_chain": [
+            "nacli",
+            "naclstack",
+            "garganacl"
+        ]
+    },
+    "934": {
+        "name": "garganacl",
+        "evolution_chain": [
+            "nacli",
+            "naclstack",
+            "garganacl"
+        ]
+    },
+    "935": {
+        "name": "charcadet",
+        "evolution_chain": [
+            "charcadet",
+            "armarouge",
+            "ceruledge"
+        ]
+    },
+    "936": {
+        "name": "armarouge",
+        "evolution_chain": [
+            "charcadet",
+            "armarouge",
+            "ceruledge"
+        ]
+    },
+    "937": {
+        "name": "ceruledge",
+        "evolution_chain": [
+            "charcadet",
+            "armarouge",
+            "ceruledge"
+        ]
+    },
+    "938": {
+        "name": "tadbulb",
+        "evolution_chain": [
+            "tadbulb",
+            "bellibolt"
+        ]
+    },
+    "939": {
+        "name": "bellibolt",
+        "evolution_chain": [
+            "tadbulb",
+            "bellibolt"
+        ]
+    },
+    "940": {
+        "name": "wattrel",
+        "evolution_chain": [
+            "wattrel",
+            "kilowattrel"
+        ]
+    },
+    "941": {
+        "name": "kilowattrel",
+        "evolution_chain": [
+            "wattrel",
+            "kilowattrel"
+        ]
+    },
+    "942": {
+        "name": "maschiff",
+        "evolution_chain": [
+            "maschiff",
+            "mabosstiff"
+        ]
+    },
+    "943": {
+        "name": "mabosstiff",
+        "evolution_chain": [
+            "maschiff",
+            "mabosstiff"
+        ]
+    },
+    "944": {
+        "name": "shroodle",
+        "evolution_chain": [
+            "shroodle",
+            "grafaiai"
+        ]
+    },
+    "945": {
+        "name": "grafaiai",
+        "evolution_chain": [
+            "shroodle",
+            "grafaiai"
+        ]
+    },
+    "946": {
+        "name": "bramblin",
+        "evolution_chain": [
+            "bramblin",
+            "brambleghast"
+        ]
+    },
+    "947": {
+        "name": "brambleghast",
+        "evolution_chain": [
+            "bramblin",
+            "brambleghast"
+        ]
+    },
+    "948": {
+        "name": "toedscool",
+        "evolution_chain": [
+            "toedscool",
+            "toedscruel"
+        ]
+    },
+    "949": {
+        "name": "toedscruel",
+        "evolution_chain": [
+            "toedscool",
+            "toedscruel"
+        ]
+    },
+    "950": {
+        "name": "klawf",
+        "evolution_chain": [
+            "klawf"
+        ]
+    },
+    "951": {
+        "name": "capsakid",
+        "evolution_chain": [
+            "capsakid",
+            "scovillain"
+        ]
+    },
+    "952": {
+        "name": "scovillain",
+        "evolution_chain": [
+            "capsakid",
+            "scovillain"
+        ]
+    },
+    "953": {
+        "name": "rellor",
+        "evolution_chain": [
+            "rellor",
+            "rabsca"
+        ]
+    },
+    "954": {
+        "name": "rabsca",
+        "evolution_chain": [
+            "rellor",
+            "rabsca"
+        ]
+    },
+    "955": {
+        "name": "flittle",
+        "evolution_chain": [
+            "flittle",
+            "espathra"
+        ]
+    },
+    "956": {
+        "name": "espathra",
+        "evolution_chain": [
+            "flittle",
+            "espathra"
+        ]
+    },
+    "957": {
+        "name": "tinkatink",
+        "evolution_chain": [
+            "tinkatink",
+            "tinkatuff",
+            "tinkaton"
+        ]
+    },
+    "958": {
+        "name": "tinkatuff",
+        "evolution_chain": [
+            "tinkatink",
+            "tinkatuff",
+            "tinkaton"
+        ]
+    },
+    "959": {
+        "name": "tinkaton",
+        "evolution_chain": [
+            "tinkatink",
+            "tinkatuff",
+            "tinkaton"
+        ]
+    },
+    "960": {
+        "name": "wiglett",
+        "evolution_chain": [
+            "wiglett",
+            "wugtrio"
+        ]
+    },
+    "961": {
+        "name": "wugtrio",
+        "evolution_chain": [
+            "wiglett",
+            "wugtrio"
+        ]
+    },
+    "962": {
+        "name": "bombirdier",
+        "evolution_chain": [
+            "bombirdier"
+        ]
+    },
+    "963": {
+        "name": "finizen",
+        "evolution_chain": [
+            "finizen",
+            "palafin"
+        ]
+    },
+    "964": {
+        "name": "palafin",
+        "evolution_chain": [
+            "finizen",
+            "palafin"
+        ]
+    },
+    "965": {
+        "name": "varoom",
+        "evolution_chain": [
+            "varoom",
+            "revavroom"
+        ]
+    },
+    "966": {
+        "name": "revavroom",
+        "evolution_chain": [
+            "varoom",
+            "revavroom"
+        ]
+    },
+    "967": {
+        "name": "cyclizar",
+        "evolution_chain": [
+            "cyclizar"
+        ]
+    },
+    "968": {
+        "name": "orthworm",
+        "evolution_chain": [
+            "orthworm"
+        ]
+    },
+    "969": {
+        "name": "glimmet",
+        "evolution_chain": [
+            "glimmet",
+            "glimmora"
+        ]
+    },
+    "970": {
+        "name": "glimmora",
+        "evolution_chain": [
+            "glimmet",
+            "glimmora"
+        ]
+    },
+    "971": {
+        "name": "greavard",
+        "evolution_chain": [
+            "greavard",
+            "houndstone"
+        ]
+    },
+    "972": {
+        "name": "houndstone",
+        "evolution_chain": [
+            "greavard",
+            "houndstone"
+        ]
+    },
+    "973": {
+        "name": "flamigo",
+        "evolution_chain": [
+            "flamigo"
+        ]
+    },
+    "974": {
+        "name": "cetoddle",
+        "evolution_chain": [
+            "cetoddle",
+            "cetitan"
+        ]
+    },
+    "975": {
+        "name": "cetitan",
+        "evolution_chain": [
+            "cetoddle",
+            "cetitan"
+        ]
+    },
+    "976": {
+        "name": "veluza",
+        "evolution_chain": [
+            "veluza"
+        ]
+    },
+    "977": {
+        "name": "dondozo",
+        "evolution_chain": [
+            "dondozo"
+        ]
+    },
+    "978": {
+        "name": "tatsugiri",
+        "evolution_chain": [
+            "tatsugiri"
+        ]
+    },
+    "979": {
+        "name": "annihilape",
+        "evolution_chain": [
+            "mankey",
+            "primeape",
+            "annihilape"
+        ]
+    },
+    "980": {
+        "name": "clodsire",
+        "evolution_chain": [
+            "wooper",
+            "quagsire",
+            "clodsire"
+        ]
+    },
+    "981": {
+        "name": "farigiraf",
+        "evolution_chain": [
+            "girafarig",
+            "farigiraf"
+        ]
+    },
+    "982": {
+        "name": "dudunsparce",
+        "evolution_chain": [
+            "dunsparce",
+            "dudunsparce"
+        ]
+    },
+    "983": {
+        "name": "kingambit",
+        "evolution_chain": [
+            "pawniard",
+            "bisharp",
+            "kingambit"
+        ]
+    },
+    "984": {
+        "name": "great-tusk",
+        "evolution_chain": [
+            "great-tusk"
+        ]
+    },
+    "985": {
+        "name": "scream-tail",
+        "evolution_chain": [
+            "scream-tail"
+        ]
+    },
+    "986": {
+        "name": "brute-bonnet",
+        "evolution_chain": [
+            "brute-bonnet"
+        ]
+    },
+    "987": {
+        "name": "flutter-mane",
+        "evolution_chain": [
+            "flutter-mane"
+        ]
+    },
+    "988": {
+        "name": "slither-wing",
+        "evolution_chain": [
+            "slither-wing"
+        ]
+    },
+    "989": {
+        "name": "sandy-shocks",
+        "evolution_chain": [
+            "sandy-shocks"
+        ]
+    },
+    "990": {
+        "name": "iron-treads",
+        "evolution_chain": [
+            "iron-treads"
+        ]
+    },
+    "991": {
+        "name": "iron-bundle",
+        "evolution_chain": [
+            "iron-bundle"
+        ]
+    },
+    "992": {
+        "name": "iron-hands",
+        "evolution_chain": [
+            "iron-hands"
+        ]
+    },
+    "993": {
+        "name": "iron-jugulis",
+        "evolution_chain": [
+            "iron-jugulis"
+        ]
+    },
+    "994": {
+        "name": "iron-moth",
+        "evolution_chain": [
+            "iron-moth"
+        ]
+    },
+    "995": {
+        "name": "iron-thorns",
+        "evolution_chain": [
+            "iron-thorns"
+        ]
+    },
+    "996": {
+        "name": "frigibax",
+        "evolution_chain": [
+            "frigibax",
+            "arctibax",
+            "baxcalibur"
+        ]
+    },
+    "997": {
+        "name": "arctibax",
+        "evolution_chain": [
+            "frigibax",
+            "arctibax",
+            "baxcalibur"
+        ]
+    },
+    "998": {
+        "name": "baxcalibur",
+        "evolution_chain": [
+            "frigibax",
+            "arctibax",
+            "baxcalibur"
+        ]
+    },
+    "999": {
+        "name": "gimmighoul",
+        "evolution_chain": [
+            "gimmighoul",
+            "gholdengo"
+        ]
+    },
+    "1000": {
+        "name": "gholdengo",
+        "evolution_chain": [
+            "gimmighoul",
+            "gholdengo"
+        ]
+    },
+    "1001": {
+        "name": "wo-chien",
+        "evolution_chain": [
+            "wo-chien"
+        ]
+    },
+    "1002": {
+        "name": "chien-pao",
+        "evolution_chain": [
+            "chien-pao"
+        ]
+    },
+    "1003": {
+        "name": "ting-lu",
+        "evolution_chain": [
+            "ting-lu"
+        ]
+    },
+    "1004": {
+        "name": "chi-yu",
+        "evolution_chain": [
+            "chi-yu"
+        ]
+    },
+    "1005": {
+        "name": "roaring-moon",
+        "evolution_chain": [
+            "roaring-moon"
+        ]
+    },
+    "1006": {
+        "name": "iron-valiant",
+        "evolution_chain": [
+            "iron-valiant"
+        ]
+    },
+    "1007": {
+        "name": "koraidon",
+        "evolution_chain": [
+            "koraidon"
+        ]
+    },
+    "1008": {
+        "name": "miraidon",
+        "evolution_chain": [
+            "miraidon"
+        ]
+    },
+    "1009": {
+        "name": "walking-wake",
+        "evolution_chain": [
+            "walking-wake"
+        ]
+    },
+    "1010": {
+        "name": "iron-leaves",
+        "evolution_chain": [
+            "iron-leaves"
+        ]
+    },
+    "1011": {
+        "name": "dipplin",
+        "evolution_chain": [
+            "applin",
+            "flapple",
+            "appletun",
+            "dipplin",
+            "hydrapple"
+        ]
+    },
+    "1012": {
+        "name": "poltchageist",
+        "evolution_chain": [
+            "poltchageist",
+            "sinistcha"
+        ]
+    },
+    "1013": {
+        "name": "sinistcha",
+        "evolution_chain": [
+            "poltchageist",
+            "sinistcha"
+        ]
+    },
+    "1014": {
+        "name": "okidogi",
+        "evolution_chain": [
+            "okidogi"
+        ]
+    },
+    "1015": {
+        "name": "munkidori",
+        "evolution_chain": [
+            "munkidori"
+        ]
+    },
+    "1016": {
+        "name": "fezandipiti",
+        "evolution_chain": [
+            "fezandipiti"
+        ]
+    },
+    "1017": {
+        "name": "ogerpon",
+        "evolution_chain": [
+            "ogerpon"
+        ]
+    },
+    "1018": {
+        "name": "archaludon",
+        "evolution_chain": [
+            "duraludon",
+            "archaludon"
+        ]
+    },
+    "1019": {
+        "name": "hydrapple",
+        "evolution_chain": [
+            "applin",
+            "flapple",
+            "appletun",
+            "dipplin",
+            "hydrapple"
+        ]
+    },
+    "1020": {
+        "name": "gouging-fire",
+        "evolution_chain": [
+            "gouging-fire"
+        ]
+    },
+    "1021": {
+        "name": "raging-bolt",
+        "evolution_chain": [
+            "raging-bolt"
+        ]
+    },
+    "1022": {
+        "name": "iron-boulder",
+        "evolution_chain": [
+            "iron-boulder"
+        ]
+    },
+    "1023": {
+        "name": "iron-crown",
+        "evolution_chain": [
+            "iron-crown"
+        ]
+    },
+    "1024": {
+        "name": "terapagos",
+        "evolution_chain": [
+            "terapagos"
+        ]
+    },
+    "1025": {
+        "name": "pecharunt",
+        "evolution_chain": [
+            "pecharunt"
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+backup/
+*.env
+.DS_Store
+Thumbs.db
+pokedex_state.json

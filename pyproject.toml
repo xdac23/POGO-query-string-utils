@@ -1,0 +1,18 @@
+[project]
+name = "pokesearch"
+version = "0.1.0"
+description = "A Pokémon GO PVP search string generator and local Pokedex helper utility."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [ { name = "pokéSearch Contributors" } ]
+keywords = ["pokemon", "pokemon go", "pvp", "search", "tkinter", "pokedex"]
+
+[project.dependencies]
+requests = ">=2.0"
+
+[tool.python.dependencies]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
